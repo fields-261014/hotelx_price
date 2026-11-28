@@ -1,6 +1,6 @@
 # HoteLux 요금 현황
 
-마지막 조회: 2026. 11. 29. AM 12:05:18 (한국 시간)
+마지막 조회: 2026. 11. 29. AM 4:06:26 (한국 시간)
 
 기준: 1박·성인 2명, 세금 포함 원화. 요금제 prive / virtuoso / exclusive (제외: vita). 알림 조건: 날짜·객실별 역대 최저 대비 8% 이상 하락, 또는 목표가 이하 첫 도달.
 
@@ -20,10 +20,9 @@
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 11/28(토) | 550,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 607,200 | – |
 | 11/29(일) | 418,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 506,000 | 418,000 |
 | 11/30(월) | 451,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 495,000 | 386,100 |
-| 12/1(화) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 362,780 |
+| 12/1(화) | 451,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 495,000 | 433,400 |
 | 12/2(수) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 361,845 |
 | 12/3(목) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 374,935 |
 | 12/4(금) | 504,900 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 554,455 | 458,150 |
@@ -42,8 +41,8 @@
 | 12/17(목) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 383,350 |
 | 12/18(금) | 546,975 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 606,815 | 503,030 |
 | 12/19(토) | 561,000 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 607,750 | 561,000 |
-| 12/20(일) | 476,850 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 561,000 | 415,140 |
-| 12/21(월) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 378,675 |
+| 12/20(일) | 해당 요금 없음 |  | – | – |
+| 12/21(월) | 해당 요금 없음 |  | – | – |
 | 12/22(화) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 383,350 |
 | 12/23(수) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 383,350 |
 | 12/24(목) | 888,250 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 935,000 | 561,000 |
@@ -74,8 +73,8 @@
 | 1/18(월) | 334,730 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 372,130 | 329,120 |
 | 1/19(화) | 343,145 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 380,545 | 337,535 |
 | 1/20(수) | 374,935 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 412,335 | 374,935 |
-| 1/21(목) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 378,675 |
-| 1/22(금) | 571,285 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 608,685 | 571,285 |
+| 1/21(목) | 해당 요금 없음 |  | – | – |
+| 1/22(금) | 해당 요금 없음 |  | – | – |
 | 1/23(토) | 521,730 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 559,130 | 519,860 |
 | 1/24(일) | 345,950 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 383,350 | 345,015 |
 | 1/25(월) | 326,315 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 363,715 | 322,575 |
@@ -100,7 +99,7 @@
 | 2/13(토) | 517,990 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 555,390 | 517,990 |
 | 2/14(일) | 354,365 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 391,765 | 354,365 |
 | 2/15(월) | 327,250 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 364,650 | 323,510 |
-| 2/16(화) | 337,535 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 374,935 | 331,925 |
+| 2/16(화) | 해당 요금 없음 |  | – | – |
 | 2/17(수) | 330,990 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 368,390 | 330,990 |
 | 2/18(목) | 337,535 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 374,935 | 335,665 |
 | 2/19(금) | 404,855 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 442,255 | 404,855 |
@@ -125,8 +124,8 @@
 | 3/10(수) | 344,080 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 381,480 | 342,210 |
 | 3/11(목) | 359,040 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 396,440 | 350,625 |
 | 3/12(금) | 484,330 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 521,730 | 480,590 |
-| 3/13(토) | 701,250 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 748,000 | 701,250 |
-| 3/14(일) | 433,840 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 471,240 | 431,970 |
+| 3/13(토) | 해당 요금 없음 |  | – | – |
+| 3/14(일) | 해당 요금 없음 |  | – | – |
 | 3/15(월) | 339,405 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 376,805 | 338,470 |
 | 3/16(화) | 346,885 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 384,285 | 345,015 |
 | 3/17(수) | 340,340 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 377,740 | 339,405 |
@@ -152,7 +151,7 @@
 | 4/6(화) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 383,350 |
 | 4/7(수) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 383,350 |
 | 4/8(목) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 383,350 |
-| 4/9(금) | 607,750 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 654,500 | 607,750 |
+| 4/9(금) | 해당 요금 없음 |  | – | – |
 | 4/10(토) | 701,250 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 748,000 | 701,250 |
 | 4/11(일) | 589,050 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 635,800 | 589,050 |
 | 4/12(월) | 383,350 | Hyatt Prive Save 15 Pct 1 King Bed-floor · Hyatt Prive Save 15 Pct | 420,750 | 383,350 |
@@ -177,7 +176,7 @@
 | 5/1(토) | 해당 요금 없음 |  | – | – |
 | 5/2(일) | 해당 요금 없음 |  | – | – |
 | 5/3(월) | 해당 요금 없음 |  | – | – |
-| 5/4(화) | 961,400 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 1,015,300 | 936,100 |
+| 5/4(화) | 해당 요금 없음 |  | – | – |
 | 5/5(수) | 451,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 495,000 | 451,000 |
 | 5/6(목) | 451,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 495,000 | 451,000 |
 | 5/7(금) | 658,900 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 702,900 | 646,800 |
@@ -200,6 +199,7 @@
 | 5/24(월) | 451,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 495,000 | 451,000 |
 | 5/25(화) | 451,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 495,000 | 451,000 |
 | 5/26(수) | 451,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 495,000 | 451,000 |
+| 5/27(목) | 451,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive | 495,000 | 451,000 |
 
 </details>
 
@@ -219,10 +219,9 @@
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 11/28(토) | 해당 요금 없음 |  | – | – |
 | 11/29(일) | 544,500 | 1 King Bed · Hyatt Prive | 544,500 | 491,260 |
 | 11/30(월) | 544,500 | 1 King Bed · Hyatt Prive | 544,500 | 491,260 |
-| 12/1(화) | 560,835 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 560,835 | 490,050 |
+| 12/1(화) | 623,150 | 1 King Bed · Hyatt Prive | 623,150 | 367,840 |
 | 12/2(수) | 560,835 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 560,835 | 490,050 |
 | 12/3(목) | 560,835 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 560,835 | 490,050 |
 | 12/4(금) | 871,200 | Hyatt Prive Save 10 Pct 1 King River Vw- · Hyatt Prive Save 10 Pct | 925,650 | 871,200 |
@@ -246,7 +245,7 @@
 | 12/22(화) | 598,950 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 598,950 | 490,050 |
 | 12/23(수) | 612,018 | Hyatt Prive Save 10 Pct 1 King Mount Vw- · Hyatt Prive Save 10 Pct | 612,018 | 581,526 |
 | 12/24(목) | 1,384,119 | Hyatt Prive Save 10 Pct 1 King Mount Vw- · Hyatt Prive Save 10 Pct | 1,384,119 | 1,078,110 |
-| 12/25(금) | 1,121,670 | Hyatt Prive Save 10 Pct 1 King Mount Vw- · Hyatt Prive Save 10 Pct | 1,121,670 | 1,059,597 |
+| 12/25(금) | 해당 요금 없음 |  | – | – |
 | 12/26(토) | 689,337 | Hyatt Prive Save 10 Pct 1 King Mount Vw- · Hyatt Prive Save 10 Pct | 689,337 | 589,149 |
 | 12/27(일) | 616,374 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 616,374 | 594,594 |
 | 12/28(월) | 621,819 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 621,819 | 604,395 |
@@ -315,7 +314,7 @@
 | 3/1(월) | 485,694 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 485,694 | 413,820 |
 | 3/2(화) | 546,678 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 546,678 | 413,820 |
 | 3/3(수) | 527,076 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 527,076 | 413,820 |
-| 3/4(목) | 555,390 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 555,390 | 420,354 |
+| 3/4(목) | 해당 요금 없음 |  | – | – |
 | 3/5(금) | 707,850 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 707,850 | 541,233 |
 | 3/6(토) | 690,426 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 690,426 | 612,018 |
 | 3/7(일) | 631,620 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 631,620 | 457,380 |
@@ -343,7 +342,7 @@
 | 3/29(월) | 457,380 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 457,380 | 457,380 |
 | 3/30(화) | 438,867 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 438,867 | 438,867 |
 | 3/31(수) | 467,181 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 467,181 | 460,647 |
-| 4/1(목) | 465,003 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 465,003 | 460,647 |
+| 4/1(목) | 해당 요금 없음 |  | – | – |
 | 4/2(금) | 595,683 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 595,683 | 586,971 |
 | 4/3(토) | 1,019,304 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 1,019,304 | 815,661 |
 | 4/4(일) | 542,080 | 1 King Bed · Hyatt Prive | 542,080 | 480,370 |
@@ -371,8 +370,8 @@
 | 4/26(월) | 413,820 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 413,820 | 413,820 |
 | 4/27(화) | 430,155 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 430,155 | 421,443 |
 | 4/28(수) | 437,778 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 437,778 | 435,600 |
-| 4/29(목) | 461,736 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 461,736 | 448,668 |
-| 4/30(금) | 528,165 | Hyatt Prive Save 10 Pct 1 King Bed-1 Kin · Hyatt Prive Save 10 Pct | 528,165 | 498,762 |
+| 4/29(목) | 해당 요금 없음 |  | – | – |
+| 4/30(금) | 해당 요금 없음 |  | – | – |
 | 5/1(토) | 694,540 | 1 King Bed · Hyatt Prive Adpr | 694,540 | 694,540 |
 | 5/2(일) | 580,800 | 1 King Bed · Hyatt Prive Adpr | 580,800 | 552,970 |
 | 5/3(월) | 494,890 | 1 King Bed · Hyatt Prive Adpr | 494,890 | 424,710 |
@@ -398,7 +397,8 @@
 | 5/23(일) | 465,850 | 1 King Bed · Hyatt Prive Adpr | 465,850 | 463,430 |
 | 5/24(월) | 404,140 | 1 King Bed · Hyatt Prive Adpr | 404,140 | 401,720 |
 | 5/25(화) | 562,650 | 1 King Bed · Hyatt Prive | 562,650 | 556,600 |
-| 5/26(수) | 582,010 | 1 King Bed · Hyatt Prive | 582,010 | 582,010 |
+| 5/26(수) | 해당 요금 없음 |  | – | – |
+| 5/27(목) | 729,630 | 1 King Bed · Hyatt Prive | 729,630 | 729,630 |
 
 </details>
 
@@ -412,20 +412,19 @@
 | 2027-02 | 2/1(월) | 508,200원 |
 | 2027-03 | 3/14(일) | 580,800원 |
 | 2027-04 | 4/25(일) | 786,500원 |
-| 2027-05 | 5/6(목) | 605,000원 |
+| 2027-05 | 5/9(일) | 665,500원 |
 
 <details><summary>날짜별 전체 보기</summary>
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 11/28(토) | 907,500 | Guest Room 1 King · HoteLux Exclusive Rate | 1,064,800 | – |
 | 11/29(일) | 641,300 | Guest Room 1 King · HoteLux Exclusive Rate | 798,600 | 641,300 |
 | 11/30(월) | 605,000 | Guest Room 1 King · HoteLux Exclusive Rate | 762,300 | 592,900 |
 | 12/1(화) | 605,000 | Guest Room 1 King · HoteLux Exclusive Rate | 762,300 | 592,900 |
 | 12/2(수) | 605,000 | Guest Room 1 King · HoteLux Exclusive Rate | 762,300 | 592,900 |
 | 12/3(목) | 641,300 | Guest Room 1 King · HoteLux Exclusive Rate | 798,600 | 629,200 |
 | 12/4(금) | 701,800 | Guest Room 1 King · HoteLux Exclusive Rate | 859,100 | 689,700 |
-| 12/5(토) | 822,800 | Guest Room 1 King · HoteLux Exclusive Rate | 980,100 | 798,600 |
+| 12/5(토) | 980,100 | Executive Lounge Access Guest Room 1 Kin · HoteLux Exclusive Rate | 1,125,300 | 955,900 |
 | 12/6(일) | 677,600 | Guest Room 1 King · HoteLux Exclusive Rate | 834,900 | 641,300 |
 | 12/7(월) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 641,300 |
 | 12/8(화) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 641,300 |
@@ -495,7 +494,7 @@
 | 2/10(수) | 532,400 | Guest Room 1 King · HoteLux Exclusive Rate | 689,700 | 532,400 |
 | 2/11(목) | 532,400 | Guest Room 1 King · HoteLux Exclusive Rate | 689,700 | 532,400 |
 | 2/12(금) | 617,100 | Guest Room 1 King · HoteLux Exclusive Rate | 774,400 | 617,100 |
-| 2/13(토) | 726,000 | Guest Room 1 King · HoteLux Exclusive Rate | 883,300 | 726,000 |
+| 2/13(토) | 883,300 | Executive Lounge Access Guest Room 1 Kin · HoteLux Exclusive Rate | 1,028,500 | 883,300 |
 | 2/14(일) | 532,400 | Guest Room 1 King · HoteLux Exclusive Rate | 689,700 | 532,400 |
 | 2/15(월) | 532,400 | Guest Room 1 King · HoteLux Exclusive Rate | 689,700 | 532,400 |
 | 2/16(화) | 556,600 | Guest Room 1 King · HoteLux Exclusive Rate | 713,900 | 544,500 |
@@ -577,16 +576,16 @@
 | 5/3(월) | 726,000 | Guest Room 1 King · HoteLux Exclusive Rate | 883,300 | 726,000 |
 | 5/4(화) | 726,000 | Guest Room 1 King · HoteLux Exclusive Rate | 883,300 | 726,000 |
 | 5/5(수) | 762,300 | Executive Lounge Access Guest Room 1 Kin · HoteLux Exclusive Rate | 907,500 | 762,300 |
-| 5/6(목) | 605,000 | Guest Room 1 King · HoteLux Exclusive Rate | 762,300 | 605,000 |
+| 5/6(목) | 762,300 | Executive Lounge Access Guest Room 1 Kin · HoteLux Exclusive Rate | 907,500 | 762,300 |
 | 5/7(금) | 726,000 | Guest Room 1 King · HoteLux Exclusive Rate | 883,300 | 726,000 |
-| 5/8(토) | 1,210,000 | Executive Lounge Access 1 Bedroom Suite  · HoteLux Exclusive Rate | 1,282,600 | 1,210,000 |
+| 5/8(토) | 1,282,600 | Executive Lounge Access 1 Bedroom Larger · HoteLux Exclusive Rate | 1,343,100 | 1,282,600 |
 | 5/9(일) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 665,500 |
 | 5/10(월) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 665,500 |
 | 5/11(화) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 665,500 |
 | 5/12(수) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 665,500 |
 | 5/13(목) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 665,500 |
 | 5/14(금) | 726,000 | Guest Room 1 King · HoteLux Exclusive Rate | 883,300 | 726,000 |
-| 5/15(토) | 1,004,300 | Executive Lounge Access Guest Room 1 Kin · HoteLux Exclusive Rate | 1,149,500 | 1,004,300 |
+| 5/15(토) | 1,149,500 | Executive Lounge Access 1 Bedroom Suite  · HoteLux Exclusive Rate | 1,222,100 | 1,149,500 |
 | 5/16(일) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 665,500 |
 | 5/17(월) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 665,500 |
 | 5/18(화) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 665,500 |
@@ -598,6 +597,7 @@
 | 5/24(월) | 822,800 | Guest Room 1 King · HoteLux Exclusive Rate | 980,100 | 822,800 |
 | 5/25(화) | 822,800 | Guest Room 1 King · HoteLux Exclusive Rate | 980,100 | 822,800 |
 | 5/26(수) | 822,800 | Guest Room 1 King · HoteLux Exclusive Rate | 980,100 | 822,800 |
+| 5/27(목) | 822,800 | Guest Room 1 King · HoteLux Exclusive Rate | 980,100 | 822,800 |
 
 </details>
 
@@ -617,7 +617,6 @@
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 11/28(토) | 750,200 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 750,200 | – |
 | 11/29(일) | 580,800 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 580,800 | 556,600 |
 | 11/30(월) | 544,500 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 544,500 | 508,200 |
 | 12/1(화) | 580,800 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 580,800 | 580,800 |
@@ -660,7 +659,7 @@
 | 1/7(목) | 484,000 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 484,000 | 435,600 |
 | 1/8(금) | 484,000 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 484,000 | 484,000 |
 | 1/9(토) | 508,200 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 508,200 | 508,200 |
-| 1/10(일) | 484,000 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 484,000 | 484,000 |
+| 1/10(일) | 해당 요금 없음 |  | – | – |
 | 1/11(월) | 484,000 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 484,000 | 484,000 |
 | 1/12(화) | 484,000 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 484,000 | 484,000 |
 | 1/13(수) | 544,500 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 544,500 | 459,800 |
@@ -797,6 +796,7 @@
 | 5/24(월) | 665,500 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 665,500 | 665,500 |
 | 5/25(화) | 665,500 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 665,500 | 665,500 |
 | 5/26(수) | 726,000 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 726,000 | 726,000 |
+| 5/27(목) | 726,000 | Luminous Exclusive Rate  Authorized Trav · Exclusive Rate | 726,000 | 726,000 |
 
 </details>
 
@@ -816,7 +816,6 @@
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 11/28(토) | 해당 요금 없음 |  | – | – |
 | 11/29(일) | 836,000 | Deluxe Room, 1 King · Virtuoso Region Apac Program | 836,000 | 693,000 |
 | 11/30(월) | 693,000 | Deluxe Room, 1 King · Virtuoso Region Apac Program | 693,000 | 693,000 |
 | 12/1(화) | 726,000 | Deluxe Room, 1 King · Virtuoso Region Apac Program | 726,000 | 693,000 |
@@ -996,6 +995,7 @@
 | 5/24(월) | 836,000 | Deluxe Room, 1 King · Virtuoso Region Apac Program | 836,000 | 836,000 |
 | 5/25(화) | 858,000 | Deluxe Room, 1 King · Virtuoso Region Apac Program | 858,000 | 858,000 |
 | 5/26(수) | 858,000 | Deluxe Room, 1 King · Virtuoso Region Apac Program | 858,000 | 858,000 |
+| 5/27(목) | 858,000 | Deluxe Room, 1 King · Virtuoso Region Apac Program | 858,000 | 858,000 |
 
 </details>
 
@@ -1015,10 +1015,9 @@
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 11/28(토) | 해당 요금 없음 |  | – | – |
-| 11/29(일) | 471,900 | Premier Twin, Mipo Harbor View · HoteLux Exclusive Rate | 544,500 | 459,800 |
+| 11/29(일) | 411,400 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 471,900 | 387,200 |
 | 11/30(월) | 338,800 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 387,200 | 338,800 |
-| 12/1(화) | 363,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 435,600 | 363,000 |
+| 12/1(화) | 363,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 447,700 | 363,000 |
 | 12/2(수) | 423,500 | Premier Twin, Mipo Harbor View · HoteLux Exclusive Rate | 520,300 | 423,500 |
 | 12/3(목) | 363,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 484,000 | 363,000 |
 | 12/4(금) | 해당 요금 없음 |  | – | – |
@@ -1038,15 +1037,15 @@
 | 12/18(금) | 459,800 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 532,400 | 459,800 |
 | 12/19(토) | 726,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 786,500 | 629,200 |
 | 12/20(일) | 459,800 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 508,200 | 459,800 |
-| 12/21(월) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 459,800 | 399,300 |
+| 12/21(월) | 411,400 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 459,800 | 399,300 |
 | 12/22(화) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 459,800 | 399,300 |
 | 12/23(수) | 423,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 484,000 | 423,500 |
 | 12/24(목) | 해당 요금 없음 |  | – | – |
 | 12/25(금) | 해당 요금 없음 |  | – | – |
 | 12/26(토) | 해당 요금 없음 |  | – | – |
 | 12/27(일) | 605,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 665,500 | 544,500 |
-| 12/28(월) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 484,000 |
-| 12/29(화) | 520,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 484,000 |
+| 12/28(월) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 641,300 | 484,000 |
+| 12/29(화) | 508,200 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 484,000 |
 | 12/30(수) | 508,200 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 592,900 | 508,200 |
 | 12/31(목) | 968,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 1,028,500 | 968,000 |
 | 1/1(금) | 해당 요금 없음 |  | – | – |
@@ -1085,8 +1084,8 @@
 | 2/3(수) | 350,900 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 399,300 | 350,900 |
 | 2/4(목) | 350,900 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 399,300 | 350,900 |
 | 2/5(금) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 484,000 |
-| 2/6(토) | 605,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 701,800 | 605,000 |
-| 2/7(일) | 605,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 701,800 | 605,000 |
+| 2/6(토) | 629,200 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 701,800 | 605,000 |
+| 2/7(일) | 629,200 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 701,800 | 605,000 |
 | 2/8(월) | 605,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 677,600 | 605,000 |
 | 2/9(화) | 363,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 411,400 | 363,000 |
 | 2/10(수) | 363,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 411,400 | 363,000 |
@@ -1145,15 +1144,15 @@
 | 4/4(일) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 544,500 |
 | 4/5(월) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
 | 4/6(화) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
-| 4/7(수) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 484,000 | 399,300 |
+| 4/7(수) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 471,900 | 399,300 |
 | 4/8(목) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 484,000 | 399,300 |
 | 4/9(금) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 629,200 | 544,500 |
 | 4/10(토) | 726,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 786,500 | 726,000 |
 | 4/11(일) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 544,500 |
 | 4/12(월) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 471,900 | 399,300 |
-| 4/13(화) | 423,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
+| 4/13(화) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
 | 4/14(수) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
-| 4/15(목) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 471,900 | 399,300 |
+| 4/15(목) | 해당 요금 없음 |  | – | – |
 | 4/16(금) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 544,500 |
 | 4/17(토) | 726,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 786,500 | 726,000 |
 | 4/18(일) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 544,500 |
@@ -1170,30 +1169,31 @@
 | 4/29(목) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
 | 4/30(금) | 617,100 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 665,500 | 605,000 |
 | 5/1(토) | 774,400 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 822,800 | 738,100 |
-| 5/2(일) | 726,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 774,400 | 713,900 |
+| 5/2(일) | 713,900 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 762,300 | 713,900 |
 | 5/3(월) | 605,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 653,400 | 605,000 |
 | 5/4(화) | 617,100 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 665,500 | 617,100 |
 | 5/5(수) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 629,200 | 544,500 |
 | 5/6(목) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 544,500 |
-| 5/7(금) | 568,700 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 641,300 | 556,600 |
-| 5/8(토) | 738,100 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 786,500 | 726,000 |
+| 5/7(금) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 653,400 | 544,500 |
+| 5/8(토) | 726,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 786,500 | 726,000 |
 | 5/9(일) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 544,500 |
 | 5/10(월) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
 | 5/11(화) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
 | 5/12(수) | 520,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 568,700 | 496,100 |
 | 5/13(목) | 653,400 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 701,800 | 653,400 |
-| 5/14(금) | 665,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 762,300 | 665,500 |
+| 5/14(금) | 689,700 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 762,300 | 665,500 |
 | 5/15(토) | 786,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 847,000 | 786,500 |
 | 5/16(일) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 617,100 | 544,500 |
 | 5/17(월) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
 | 5/18(화) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
 | 5/19(수) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 484,000 | 399,300 |
 | 5/20(목) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
-| 5/21(금) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 641,300 | 544,500 |
+| 5/21(금) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 629,200 | 544,500 |
 | 5/22(토) | 726,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 786,500 | 726,000 |
 | 5/23(일) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 544,500 |
 | 5/24(월) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 459,800 | 399,300 |
 | 5/25(화) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 459,800 | 399,300 |
 | 5/26(수) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
+| 5/27(목) | 399,300 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 496,100 | 399,300 |
 
 </details>
