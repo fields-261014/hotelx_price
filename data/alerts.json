@@ -1,18 +1,68 @@
 {
- "runAt": "2026-11-29T04:30:01.719Z",
+ "runAt": "2026-11-29T15:06:27.894Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-12",
-   "room": "1 King Bed River View",
-   "plan": "Hyatt Prive",
-   "prev": 1234200,
-   "now": 968000,
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-03-12",
+   "room": "Luminous Exclusive Rate  Authorized Travel Advisors Only  Deluxe Guest Room 1 King",
+   "plan": "Exclusive Rate",
+   "prev": 665500,
+   "now": 544500,
    "kind": "drop",
-   "pct": 21.6
+   "pct": 18.2
+  },
+  {
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-03-12",
+   "room": "Luminous Exclusive Rate  Authorized Travel Advisors Only  Deluxe Guest Room 2 Double",
+   "plan": "Exclusive Rate",
+   "prev": 665500,
+   "now": 544500,
+   "kind": "drop",
+   "pct": 18.2
+  },
+  {
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-03-13",
+   "room": "Luminous Exclusive Rate  Authorized Travel Advisors Only  Deluxe Guest Room 1 King",
+   "plan": "Exclusive Rate",
+   "prev": 726000,
+   "now": 665500,
+   "kind": "drop",
+   "pct": 8.3
+  },
+  {
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-03-13",
+   "room": "Luminous Exclusive Rate  Authorized Travel Advisors Only  Deluxe Guest Room 2 Double",
+   "plan": "Exclusive Rate",
+   "prev": 726000,
+   "now": 665500,
+   "kind": "drop",
+   "pct": 8.3
+  },
+  {
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-03-19",
+   "room": "Luminous Exclusive Rate  Authorized Travel Advisors Only  Deluxe Guest Room 1 King",
+   "plan": "Exclusive Rate",
+   "prev": 665500,
+   "now": 605000,
+   "kind": "drop",
+   "pct": 9.1
+  },
+  {
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-03-19",
+   "room": "Luminous Exclusive Rate  Authorized Travel Advisors Only  Deluxe Guest Room 2 Double",
+   "plan": "Exclusive Rate",
+   "prev": 665500,
+   "now": 605000,
+   "kind": "drop",
+   "pct": 9.1
   }
  ],
  "best": {
