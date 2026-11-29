@@ -1,9 +1,20 @@
 {
- "runAt": "2026-11-28T19:06:26.216Z",
+ "runAt": "2026-11-29T04:30:01.719Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
- "alerts": [],
+ "alerts": [
+  {
+   "hotel": "그랜드 하얏트 서울",
+   "date": "2026-12-12",
+   "room": "1 King Bed River View",
+   "plan": "Hyatt Prive",
+   "prev": 1234200,
+   "now": 968000,
+   "kind": "drop",
+   "pct": 21.6
+  }
+ ],
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
