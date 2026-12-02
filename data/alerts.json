@@ -1,18 +1,38 @@
 {
- "runAt": "2026-12-02T08:52:57.075Z",
+ "runAt": "2026-12-02T19:15:24.998Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
+   "hotel": "파크 하얏트 부산",
+   "date": "2026-12-05",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive",
+   "prev": 713900,
+   "now": 605000,
+   "kind": "drop",
+   "pct": 15.3
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2026-12-05",
+   "room": "1 King Bed Deluxe",
+   "plan": "Hyatt Prive",
+   "prev": 840400,
+   "now": 660000,
+   "kind": "drop",
+   "pct": 21.5
+  },
+  {
    "hotel": "JW 메리어트 서울(강남)",
-   "date": "2026-12-18",
+   "date": "2026-12-05",
    "room": "Guest Room 1 King",
    "plan": "HoteLux Exclusive Rate",
-   "prev": 726000,
-   "now": 665500,
+   "prev": 798600,
+   "now": 726000,
    "kind": "drop",
-   "pct": 8.3
+   "pct": 9.1
   }
  ],
  "best": {
