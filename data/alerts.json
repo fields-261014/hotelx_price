@@ -1,68 +1,38 @@
 {
- "runAt": "2026-12-01T13:00:14.652Z",
+ "runAt": "2026-12-02T01:03:16.274Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
    "hotel": "파크 하얏트 부산",
-   "date": "2026-12-05",
+   "date": "2026-12-04",
+   "room": "1 King Bed Deluxe",
+   "plan": "Hyatt Prive",
+   "prev": 651200,
+   "now": 594000,
+   "kind": "drop",
+   "pct": 8.8
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-02-07",
    "room": "Hyatt Prive Save 15 Pct 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
    "plan": "Hyatt Prive Save 15 Pct",
-   "prev": 561000,
-   "now": 514250,
+   "prev": 553520,
+   "now": 490875,
    "kind": "drop",
-   "pct": 8.3
+   "pct": 11.3
   },
   {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-12",
-   "room": "Hyatt Prive Save 10 Pct 1 King Mount Vw-1 King Bed-30 Sq M-modernized- Namsan View-high Floor-free",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 1078110,
-   "now": 736164,
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-02-07",
+   "room": "Hyatt Prive Save 15 Pct 1 King Deluxe-king Bed-49 Sqm-marina View-large Work Deskfloor To Ceiling Windows-",
+   "plan": "Hyatt Prive Save 15 Pct",
+   "prev": 590920,
+   "now": 528275,
    "kind": "drop",
-   "pct": 31.7
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-31",
-   "room": "Hyatt Prive Save 10 Pct 1 King Mount Vw-1 King Bed-30 Sq M-modernized- Namsan View-high Floor-free",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 1340559,
-   "now": 1166319,
-   "kind": "drop",
-   "pct": 13
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-31",
-   "room": "Hyatt Prive Save 10 Pct 2 Twin Mount Vw-2 Sgl Beds-30 Sq M-modernized- Namsan View-high Floor-free Wifi-",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 1351449,
-   "now": 1166319,
-   "kind": "drop",
-   "pct": 13.7
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-04-18",
-   "room": "Hyatt Prive Save 10 Pct 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 457380,
-   "now": 406197,
-   "kind": "drop",
-   "pct": 11.2
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-04-18",
-   "room": "Hyatt Prive Save 10 Pct 2 Twin Beds-2 Sgl Beds-30 Sq M-picturesque View Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 457380,
-   "now": 406197,
-   "kind": "drop",
-   "pct": 11.2
+   "pct": 10.6
   }
  ],
  "best": {
@@ -103,7 +73,7 @@
   },
   "signiel-busan": {
    "name": "시그니엘 부산",
-   "date": "2026-12-01",
+   "date": "2026-12-08",
    "krw": 350900,
    "room": "Grand Deluxe Double Mipo Harbor View",
    "plan": "HoteLux Exclusive Rate"
