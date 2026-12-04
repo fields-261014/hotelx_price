@@ -1,58 +1,18 @@
 {
- "runAt": "2026-12-04T12:19:58.913Z",
+ "runAt": "2026-12-04T20:03:35.719Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-08",
-   "room": "Hyatt Prive Save 10 Pct 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 556200,
-   "now": 490050,
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-04-23",
+   "room": "Hyatt Prive Save 15 Pct 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive Save 15 Pct",
+   "prev": 483395,
+   "now": 442255,
    "kind": "drop",
-   "pct": 11.9
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-09",
-   "room": "Hyatt Prive Save 10 Pct 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 594000,
-   "now": 490050,
-   "kind": "drop",
-   "pct": 17.5
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-01-09",
-   "room": "Hyatt Prive Save 10 Pct 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 491139,
-   "now": 435600,
-   "kind": "drop",
-   "pct": 11.3
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-01-09",
-   "room": "Hyatt Prive Save 10 Pct 2 Twin Beds-2 Sgl Beds-30 Sq M-picturesque View Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 491139,
-   "now": 435600,
-   "kind": "drop",
-   "pct": 11.3
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-01-23",
-   "room": "Hyatt Prive Save 10 Pct 2 Twin Beds-2 Sgl Beds-30 Sq M-picturesque View Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 540000,
-   "now": 491139,
-   "kind": "drop",
-   "pct": 9
+   "pct": 8.5
   }
  ],
  "best": {
