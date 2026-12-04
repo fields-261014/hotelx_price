@@ -1,148 +1,68 @@
 {
- "runAt": "2026-12-03T22:55:10.256Z",
+ "runAt": "2026-12-04T06:55:21.232Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
    "hotel": "파크 하얏트 부산",
-   "date": "2027-04-23",
-   "room": "Hyatt Prive Save 15 Pct 1 King Deluxe-king Bed-49 Sqm-marina View-large Work Deskfloor To Ceiling Windows-",
-   "plan": "Hyatt Prive Save 15 Pct",
-   "prev": 576895,
-   "now": 520795,
-   "kind": "drop",
-   "pct": 9.7
-  },
-  {
-   "hotel": "파크 하얏트 부산",
-   "date": "2027-05-04",
+   "date": "2027-05-16",
    "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
    "plan": "Hyatt Prive",
-   "prev": 918500,
-   "now": 826100,
+   "prev": 643500,
+   "now": 590700,
    "kind": "drop",
-   "pct": 10.1
+   "pct": 8.2
   },
   {
    "hotel": "파크 하얏트 부산",
-   "date": "2027-05-04",
+   "date": "2027-05-16",
    "room": "1 King Bed Deluxe",
    "plan": "Hyatt Prive",
-   "prev": 964700,
-   "now": 870100,
+   "prev": 748000,
+   "now": 634700,
    "kind": "drop",
-   "pct": 9.8
+   "pct": 15.1
   },
   {
    "hotel": "파크 하얏트 부산",
-   "date": "2027-05-09",
+   "date": "2027-05-30",
    "room": "1 King Bed Deluxe",
    "plan": "Hyatt Prive",
-   "prev": 642400,
-   "now": 552200,
+   "prev": 633600,
+   "now": 547800,
    "kind": "drop",
-   "pct": 14
+   "pct": 13.5
   },
   {
-   "hotel": "파크 하얏트 부산",
-   "date": "2027-05-21",
-   "room": "1 King Bed Deluxe",
-   "plan": "Hyatt Prive",
-   "prev": 668800,
-   "now": 608300,
-   "kind": "drop",
-   "pct": 9
-  },
-  {
-   "hotel": "파크 하얏트 부산",
-   "date": "2027-05-22",
-   "room": "1 King Bed Deluxe",
-   "plan": "Hyatt Prive",
-   "prev": 873400,
-   "now": 803000,
-   "kind": "drop",
-   "pct": 8.1
-  },
-  {
-   "hotel": "파크 하얏트 부산",
-   "date": "2027-05-23",
-   "room": "1 King Bed Deluxe",
-   "plan": "Hyatt Prive",
-   "prev": 631400,
-   "now": 542300,
-   "kind": "drop",
-   "pct": 14.1
-  },
-  {
-   "hotel": "파크 하얏트 부산",
-   "date": "2027-05-28",
-   "room": "1 King Bed Deluxe",
-   "plan": "Hyatt Prive",
-   "prev": 696300,
-   "now": 613800,
-   "kind": "drop",
-   "pct": 11.8
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-29",
-   "room": "Hyatt Prive Save 10 Pct 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 581526,
-   "now": 513000,
-   "kind": "drop",
-   "pct": 11.8
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-29",
-   "room": "Hyatt Prive Save 10 Pct 2 Twin Beds-2 Sgl Beds-30 Sq M-picturesque View Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 581526,
-   "now": 513000,
-   "kind": "drop",
-   "pct": 11.8
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-03-13",
-   "room": "Hyatt Prive Save 10 Pct 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 514008,
-   "now": 448200,
-   "kind": "drop",
-   "pct": 12.8
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-03-13",
-   "room": "Hyatt Prive Save 10 Pct 2 Twin Beds-2 Sgl Beds-30 Sq M-picturesque View Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 514008,
-   "now": 448200,
-   "kind": "drop",
-   "pct": 12.8
-  },
-  {
-   "hotel": "시그니엘 부산",
-   "date": "2027-05-03",
-   "room": "Grand Deluxe Double Mipo Harbor View",
+   "hotel": "JW 메리어트 서울(강남)",
+   "date": "2027-01-22",
+   "room": "Guest Room 1 King",
    "plan": "HoteLux Exclusive Rate",
    "prev": 605000,
-   "now": 532400,
+   "now": 544500,
    "kind": "drop",
-   "pct": 12
+   "pct": 10
   },
   {
-   "hotel": "시그니엘 부산",
-   "date": "2027-05-03",
-   "room": "Premier Twin, Mipo Harbor View",
+   "hotel": "JW 메리어트 서울(강남)",
+   "date": "2027-01-23",
+   "room": "Guest Room 1 King",
    "plan": "HoteLux Exclusive Rate",
-   "prev": 653400,
-   "now": 580800,
+   "prev": 665500,
+   "now": 605000,
    "kind": "drop",
-   "pct": 11.1
+   "pct": 9.1
+  },
+  {
+   "hotel": "JW 메리어트 서울(강남)",
+   "date": "2027-01-30",
+   "room": "Guest Room 1 King",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 726000,
+   "now": 665500,
+   "kind": "drop",
+   "pct": 8.3
   }
  ],
  "best": {
@@ -162,7 +82,7 @@
   },
   "jw-marriott-seoul": {
    "name": "JW 메리어트 서울(강남)",
-   "date": "2027-01-31",
+   "date": "2027-01-24",
    "krw": 508200,
    "room": "Guest Room 1 King",
    "plan": "HoteLux Exclusive Rate"
