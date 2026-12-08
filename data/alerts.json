@@ -1,9 +1,50 @@
 {
- "runAt": "2026-12-08T17:51:17.191Z",
+ "runAt": "2026-12-08T22:41:22.543Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
- "alerts": [],
+ "alerts": [
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2026-12-16",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive",
+   "prev": 451000,
+   "now": 411400,
+   "kind": "drop",
+   "pct": 8.8
+  },
+  {
+   "hotel": "그랜드 하얏트 서울",
+   "date": "2026-12-09",
+   "room": "2 Twin Beds Mountain View",
+   "plan": "Hyatt Prive",
+   "prev": 752620,
+   "now": 646800,
+   "kind": "drop",
+   "pct": 14.1
+  },
+  {
+   "hotel": "그랜드 하얏트 서울",
+   "date": "2026-12-12",
+   "room": "Hyatt Prive Save 10 Pct 2 Twin Corner-2 Sgl Beds-45 Sq M-large Room- Free Wifiseparate Shower -bath-round",
+   "plan": "Hyatt Prive Save 10 Pct",
+   "prev": 1368360,
+   "now": 1229040,
+   "kind": "drop",
+   "pct": 10.2
+  },
+  {
+   "hotel": "그랜드 하얏트 서울",
+   "date": "2026-12-25",
+   "room": "1 King Bed Mountain View",
+   "plan": "Hyatt Prive",
+   "prev": 1437600,
+   "now": 1267200,
+   "kind": "drop",
+   "pct": 11.9
+  }
+ ],
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
@@ -14,10 +55,10 @@
   },
   "grand-hyatt-seoul": {
    "name": "그랜드 하얏트 서울",
-   "date": "2027-05-17",
-   "krw": 364800,
-   "room": "Hyatt Prive Adpr 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Adpr"
+   "date": "2027-04-18",
+   "krw": 388800,
+   "room": "Hyatt Prive Save 10 Pct 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
+   "plan": "Hyatt Prive Save 10 Pct"
   },
   "jw-marriott-seoul": {
    "name": "JW 메리어트 서울(강남)",
