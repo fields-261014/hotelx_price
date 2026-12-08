@@ -1,68 +1,18 @@
 {
- "runAt": "2026-12-07T18:13:05.915Z",
+ "runAt": "2026-12-08T00:41:55.645Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
    "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-18",
-   "room": "Hyatt Prive Save 10 Pct 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
+   "date": "2026-12-12",
+   "room": "Hyatt Prive Save 10 Pct 2 Twin Corner-2 Sgl Beds-45 Sq M-large Room- Free Wifiseparate Shower -bath-round",
    "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 647955,
-   "now": 490050,
+   "prev": 1521333,
+   "now": 1395009,
    "kind": "drop",
-   "pct": 24.4
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-18",
-   "room": "Hyatt Prive Save 10 Pct 2 Twin Beds-2 Sgl Beds-30 Sq M-picturesque View Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 647955,
-   "now": 490050,
-   "kind": "drop",
-   "pct": 24.4
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-23",
-   "room": "Hyatt Prive Save 10 Pct 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 609840,
-   "now": 490050,
-   "kind": "drop",
-   "pct": 19.6
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-23",
-   "room": "Hyatt Prive Save 10 Pct 2 Twin Beds-2 Sgl Beds-30 Sq M-picturesque View Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 609840,
-   "now": 490050,
-   "kind": "drop",
-   "pct": 19.6
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-02-06",
-   "room": "Hyatt Prive Save 10 Pct 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 540000,
-   "now": 481338,
-   "kind": "drop",
-   "pct": 10.9
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-02-06",
-   "room": "Hyatt Prive Save 10 Pct 2 Twin Beds-2 Sgl Beds-30 Sq M-picturesque View Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Save 10 Pct",
-   "prev": 540000,
-   "now": 481338,
-   "kind": "drop",
-   "pct": 10.9
+   "pct": 8.3
   }
  ],
  "best": {
