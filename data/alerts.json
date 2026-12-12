@@ -1,40 +1,9 @@
 {
- "runAt": "2026-12-11T22:59:24.501Z",
+ "runAt": "2026-12-12T04:23:04.880Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
- "alerts": [
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-12",
-   "room": "Grand Executive Suite King",
-   "plan": "Hyatt Prive",
-   "prev": 2147750,
-   "now": 1837990,
-   "kind": "drop",
-   "pct": 14.4
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-28",
-   "room": "Hyatt Prive Adpr 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Adpr",
-   "prev": 584430,
-   "now": 506990,
-   "kind": "drop",
-   "pct": 13.3
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-28",
-   "room": "Hyatt Prive Adpr 2 Twin Beds-2 Sgl Beds-30 Sq M-picturesque View Free Wififloor To Ceiling Window-round",
-   "plan": "Hyatt Prive Adpr",
-   "prev": 584430,
-   "now": 506990,
-   "kind": "drop",
-   "pct": 13.3
-  }
- ],
+ "alerts": [],
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
