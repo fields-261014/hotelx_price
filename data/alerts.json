@@ -1,25 +1,65 @@
 {
- "runAt": "2026-12-12T13:03:08.678Z",
+ "runAt": "2026-12-12T21:36:08.425Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-12",
-   "room": "1 King Bed Club Access",
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-11",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
    "plan": "Hyatt Prive",
-   "prev": 1512500,
-   "now": 1286230,
+   "prev": 388300,
+   "now": 356400,
    "kind": "drop",
-   "pct": 15
+   "pct": 8.2
+  },
+  {
+   "hotel": "그랜드 하얏트 서울",
+   "date": "2026-12-27",
+   "room": "Hyatt Prive Adpr 1 King Bed-1 King Bed-30 Sq M-picturesque View- Free Wififloor To Ceiling Window-round",
+   "plan": "Hyatt Prive Adpr",
+   "prev": 803440,
+   "now": 724790,
+   "kind": "drop",
+   "pct": 9.8
+  },
+  {
+   "hotel": "그랜드 하얏트 서울",
+   "date": "2026-12-27",
+   "room": "Hyatt Prive Adpr 2 Twin Beds-2 Sgl Beds-30 Sq M-picturesque View Free Wififloor To Ceiling Window-round",
+   "plan": "Hyatt Prive Adpr",
+   "prev": 803440,
+   "now": 724790,
+   "kind": "drop",
+   "pct": 9.8
+  },
+  {
+   "hotel": "그랜드 하얏트 서울",
+   "date": "2027-01-01",
+   "room": "Hyatt Prive Adpr 1 King Mount Vw-1 King Bed-30 Sq M-modernized- Namsan View-high Floor-free",
+   "plan": "Hyatt Prive Adpr",
+   "prev": 692120,
+   "now": 617100,
+   "kind": "drop",
+   "pct": 10.8
+  },
+  {
+   "hotel": "그랜드 하얏트 서울",
+   "date": "2027-01-01",
+   "room": "Hyatt Prive Adpr 2 Twin Mount Vw-2 Sgl Beds-30 Sq M-modernized- Namsan View-high Floor-free Wifi-",
+   "plan": "Hyatt Prive Adpr",
+   "prev": 692120,
+   "now": 617100,
+   "kind": "drop",
+   "pct": 10.8
   }
  ],
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
-   "date": "2027-01-04",
-   "krw": 365200,
+   "date": "2027-01-11",
+   "krw": 356400,
    "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
    "plan": "Hyatt Prive"
   },
