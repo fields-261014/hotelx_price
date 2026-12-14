@@ -1,28 +1,188 @@
 {
- "runAt": "2026-12-14T02:44:24.647Z",
+ "runAt": "2026-12-14T11:33:19.618Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
    "hotel": "파크 하얏트 부산",
-   "date": "2026-12-18",
+   "date": "2026-12-27",
    "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
    "plan": "Hyatt Prive",
-   "prev": 621500,
-   "now": 550000,
+   "prev": 693000,
+   "now": 605000,
    "kind": "drop",
-   "pct": 11.5
+   "pct": 12.7
   },
   {
    "hotel": "파크 하얏트 부산",
-   "date": "2026-12-18",
-   "room": "2 Twin Beds Family Deluxe 1 Queen Bed And 1 Single Bed",
+   "date": "2026-12-27",
+   "room": "1 King Bed Deluxe",
    "plan": "Hyatt Prive",
-   "prev": 654500,
-   "now": 600600,
+   "prev": 748000,
+   "now": 660000,
+   "kind": "drop",
+   "pct": 11.8
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-01",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive",
+   "prev": 1045000,
+   "now": 880000,
+   "kind": "drop",
+   "pct": 15.8
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-01",
+   "room": "1 King Bed Deluxe",
+   "plan": "Hyatt Prive",
+   "prev": 1089000,
+   "now": 935000,
+   "kind": "drop",
+   "pct": 14.1
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-08",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive",
+   "prev": 515900,
+   "now": 451000,
+   "kind": "drop",
+   "pct": 12.6
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-08",
+   "room": "1 King Bed Deluxe",
+   "plan": "Hyatt Prive",
+   "prev": 559900,
+   "now": 506000,
+   "kind": "drop",
+   "pct": 9.6
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-09",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive",
+   "prev": 594000,
+   "now": 517000,
+   "kind": "drop",
+   "pct": 13
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-09",
+   "room": "1 King Bed Deluxe",
+   "plan": "Hyatt Prive",
+   "prev": 638000,
+   "now": 572000,
+   "kind": "drop",
+   "pct": 10.3
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-16",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive",
+   "prev": 602800,
+   "now": 517000,
+   "kind": "drop",
+   "pct": 14.2
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-16",
+   "room": "1 King Bed Deluxe",
+   "plan": "Hyatt Prive",
+   "prev": 646800,
+   "now": 572000,
+   "kind": "drop",
+   "pct": 11.6
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-22",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive",
+   "prev": 507100,
+   "now": 451000,
+   "kind": "drop",
+   "pct": 11.1
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-22",
+   "room": "1 King Bed Deluxe",
+   "plan": "Hyatt Prive",
+   "prev": 551100,
+   "now": 506000,
    "kind": "drop",
    "pct": 8.2
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-23",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive",
+   "prev": 594000,
+   "now": 517000,
+   "kind": "drop",
+   "pct": 13
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-23",
+   "room": "1 King Bed Deluxe",
+   "plan": "Hyatt Prive",
+   "prev": 638000,
+   "now": 572000,
+   "kind": "drop",
+   "pct": 10.3
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-30",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive",
+   "prev": 602800,
+   "now": 517000,
+   "kind": "drop",
+   "pct": 14.2
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-01-30",
+   "room": "1 King Bed Deluxe",
+   "plan": "Hyatt Prive",
+   "prev": 646800,
+   "now": 572000,
+   "kind": "drop",
+   "pct": 11.6
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-02-13",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive",
+   "prev": 589600,
+   "now": 517000,
+   "kind": "drop",
+   "pct": 12.3
+  },
+  {
+   "hotel": "파크 하얏트 부산",
+   "date": "2027-02-13",
+   "room": "1 King Bed Deluxe",
+   "plan": "Hyatt Prive",
+   "prev": 633600,
+   "now": 572000,
+   "kind": "drop",
+   "pct": 9.7
   }
  ],
  "best": {
