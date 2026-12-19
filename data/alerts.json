@@ -1,25 +1,35 @@
 {
- "runAt": "2026-12-18T17:03:36.306Z",
+ "runAt": "2026-12-19T03:15:54.305Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
-   "hotel": "시그니엘 부산",
-   "date": "2026-12-22",
-   "room": "Signiel Premier Double, Mipo Harbor View",
-   "plan": "HoteLux Exclusive Rate",
-   "prev": 580800,
-   "now": 520300,
+   "hotel": "그랜드 하얏트 서울",
+   "date": "2026-12-30",
+   "room": "1 King Bed",
+   "plan": "Exclusive Rate",
+   "prev": 609840,
+   "now": 544500,
    "kind": "drop",
-   "pct": 10.4
+   "pct": 10.7
+  },
+  {
+   "hotel": "그랜드 하얏트 서울",
+   "date": "2026-12-30",
+   "room": "2 Twin Beds",
+   "plan": "Exclusive Rate",
+   "prev": 609840,
+   "now": 544500,
+   "kind": "drop",
+   "pct": 10.7
   }
  ],
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
    "date": "2027-01-05",
-   "krw": 368500,
+   "krw": 360800,
    "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
    "plan": "Hyatt Prive Rate"
   },
@@ -27,7 +37,7 @@
    "name": "그랜드 하얏트 서울",
    "date": "2027-04-19",
    "krw": 367840,
-   "room": "1 King Bed",
+   "room": "2 Twin Beds",
    "plan": "Exclusive Rate Advance Purchase"
   },
   "jw-marriott-seoul": {
