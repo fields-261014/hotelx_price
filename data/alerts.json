@@ -1,28 +1,28 @@
 {
- "runAt": "2026-12-19T03:15:54.305Z",
+ "runAt": "2026-12-19T11:29:50.409Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-30",
-   "room": "1 King Bed",
-   "plan": "Exclusive Rate",
-   "prev": 609840,
-   "now": 544500,
+   "hotel": "파크 하얏트 부산",
+   "date": "2026-12-19",
+   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
+   "plan": "Hyatt Prive Rate",
+   "prev": 660000,
+   "now": 592900,
    "kind": "drop",
-   "pct": 10.7
+   "pct": 10.2
   },
   {
    "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-30",
-   "room": "2 Twin Beds",
+   "date": "2026-12-25",
+   "room": "1 King Bed Mountain View",
    "plan": "Exclusive Rate",
-   "prev": 609840,
-   "now": 544500,
+   "prev": 1242670,
+   "now": 1108360,
    "kind": "drop",
-   "pct": 10.7
+   "pct": 10.8
   }
  ],
  "best": {
