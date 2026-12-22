@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-22T13:33:37.428Z",
+ "runAt": "2026-12-22T18:13:14.349Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
@@ -7,8 +7,8 @@
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
-   "date": "2027-01-05",
-   "krw": 372900,
+   "date": "2027-01-04",
+   "krw": 368500,
    "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
    "plan": "Hyatt Prive Rate"
   },
@@ -16,7 +16,7 @@
    "name": "그랜드 하얏트 서울",
    "date": "2027-04-19",
    "krw": 367840,
-   "room": "1 King Bed",
+   "room": "2 Twin Beds",
    "plan": "Exclusive Rate Advance Purchase"
   },
   "jw-marriott-seoul": {
