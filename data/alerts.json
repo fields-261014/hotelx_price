@@ -1,70 +1,9 @@
 {
- "runAt": "2026-12-23T13:13:17.105Z",
+ "runAt": "2026-12-23T18:12:52.035Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
- "alerts": [
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-01-18",
-   "room": "Deluxe Room, 1 King Bed",
-   "plan": "Exclusive Rate",
-   "prev": 435600,
-   "now": 399300,
-   "kind": "drop",
-   "pct": 8.3
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-01-18",
-   "room": "Deluxe Guest Room, 2 Double Beds",
-   "plan": "Exclusive Rate",
-   "prev": 435600,
-   "now": 399300,
-   "kind": "drop",
-   "pct": 8.3
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-01-19",
-   "room": "Deluxe Room, 1 King Bed",
-   "plan": "Exclusive Rate",
-   "prev": 435600,
-   "now": 399300,
-   "kind": "drop",
-   "pct": 8.3
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-01-19",
-   "room": "Deluxe Guest Room, 2 Double Beds",
-   "plan": "Exclusive Rate",
-   "prev": 435600,
-   "now": 399300,
-   "kind": "drop",
-   "pct": 8.3
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-01-20",
-   "room": "Deluxe Room, 1 King Bed",
-   "plan": "Exclusive Rate",
-   "prev": 435600,
-   "now": 399300,
-   "kind": "drop",
-   "pct": 8.3
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-01-20",
-   "room": "Deluxe Guest Room, 2 Double Beds",
-   "plan": "Exclusive Rate",
-   "prev": 435600,
-   "now": 399300,
-   "kind": "drop",
-   "pct": 8.3
-  }
- ],
+ "alerts": [],
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
