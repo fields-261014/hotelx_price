@@ -1,6 +1,6 @@
 # HoteLux 요금 현황
 
-마지막 조회: 2026. 12. 25. PM 12:58:01 (한국 시간)
+마지막 조회: 2026. 12. 25. PM 10:10:56 (한국 시간)
 
 기준: 1박·성인 2명, 세금 포함 원화. 요금제 prive / virtuoso / exclusive (제외: vita). 알림 조건: 날짜·객실별 역대 최저 대비 8% 이상 하락, 또는 목표가 이하 첫 도달.
 
@@ -20,14 +20,14 @@
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 12/25(금) | 988,900 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | – | 715,000 |
+| 12/25(금) | 737,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | – | 715,000 |
 | 12/26(토) | 660,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 715,000 | 660,000 |
 | 12/27(일) | 693,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 748,000 | 605,000 |
 | 12/28(월) | 660,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 704,000 | 451,000 |
 | 12/29(화) | 605,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 649,000 | 451,000 |
 | 12/30(수) | 605,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 649,000 | 451,000 |
 | 12/31(목) | 770,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 825,000 | 770,000 |
-| 1/1(금) | 770,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 815,100 | 770,000 |
+| 1/1(금) | 770,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 825,000 | 770,000 |
 | 1/2(토) | 605,000 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 660,000 | 605,000 |
 | 1/3(일) | 436,700 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 480,700 | 412,500 |
 | 1/4(월) | 368,500 | Standard Rate 1 King Bed-floor To Ceilin · Hyatt Prive Rate | 412,500 | 365,200 |
@@ -219,170 +219,170 @@
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 12/25(금) | 1,089,000 | 2 Twin Beds · Exclusive Rate | 2,238,500 | 847,000 |
-| 12/26(토) | 1,089,000 | 2 Twin Beds · Exclusive Rate | 1,089,000 | 544,500 |
-| 12/27(일) | 822,800 | 1 King Bed Mountain View · Exclusive Rate | 907,500 | 660,660 |
-| 12/28(월) | 694,540 | 1 King Bed Mountain View · Exclusive Rate | 774,400 | 677,600 |
-| 12/29(화) | 544,500 | 2 Twin Beds · Exclusive Rate | 544,500 | 544,500 |
-| 12/30(수) | 787,710 | 1 King Bed Mountain View · Exclusive Rate | 787,710 | 787,710 |
-| 12/31(목) | 847,000 | 2 Twin Beds · Exclusive Rate | 847,000 | 787,710 |
-| 1/1(금) | 544,500 | 1 King Bed · Exclusive Rate | 705,430 | 544,500 |
-| 1/2(토) | 654,610 | 2 Twin Beds Mountain View · Exclusive Rate | 654,610 | 589,270 |
-| 1/3(일) | 447,700 | 2 Twin Beds · Exclusive Rate | 447,700 | 412,610 |
+| 12/25(금) | 1,089,000 | 2 Twin Beds · Exclusive Rate | – | 847,000 |
+| 12/26(토) | 1,089,000 | 1 King Bed · Exclusive Rate | 1,089,000 | 544,500 |
+| 12/27(일) | 798,600 | 1 King Bed · Exclusive Rate | 822,800 | 544,500 |
+| 12/28(월) | 706,640 | 1 King Bed Mountain View · Exclusive Rate | 774,400 | 677,600 |
+| 12/29(화) | 544,500 | 1 King Bed · Exclusive Rate | 665,500 | 544,500 |
+| 12/30(수) | 544,500 | 1 King Bed · Exclusive Rate | 787,710 | 544,500 |
+| 12/31(목) | 847,000 | 1 King Bed · Exclusive Rate | 847,000 | 787,710 |
+| 1/1(금) | 580,800 | 1 King Bed · Exclusive Rate | 580,800 | 544,500 |
+| 1/2(토) | 654,610 | 1 King Bed Mountain View · Exclusive Rate | 654,610 | 589,270 |
+| 1/3(일) | 447,700 | 1 King Bed · Exclusive Rate | 447,700 | 412,610 |
 | 1/4(월) | 508,200 | 2 Twin Beds · Exclusive Rate | 508,200 | 338,800 |
 | 1/5(화) | 508,200 | 2 Twin Beds · Exclusive Rate | 508,200 | 338,800 |
-| 1/6(수) | 508,200 | 1 King Bed · Exclusive Rate | 508,200 | 338,800 |
-| 1/7(목) | 508,200 | 1 King Bed · Exclusive Rate | 508,200 | 338,800 |
+| 1/6(수) | 508,200 | 2 Twin Beds · Exclusive Rate | 508,200 | 338,800 |
+| 1/7(목) | 508,200 | 2 Twin Beds · Exclusive Rate | 508,200 | 338,800 |
 | 1/8(금) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 346,060 |
-| 1/9(토) | 1,022,450 | 1 King Bed Mountain View · Exclusive Rate Advance Purchase | 1,271,710 | 943,800 |
+| 1/9(토) | 1,022,450 | 1 King Bed Mountain View · Exclusive Rate Advance Purchase | 1,240,250 | 943,800 |
 | 1/10(일) | 418,660 | 2 Twin Beds · Exclusive Rate Advance Purchase | 418,660 | 320,650 |
-| 1/11(월) | 410,190 | 2 Twin Beds · Exclusive Rate Advance Purchase | 410,190 | 338,800 |
-| 1/12(화) | 조회 실패 | | | |
-| 1/13(수) | 407,770 | 2 Twin Beds · Exclusive Rate Advance Purchase | 407,770 | 338,800 |
+| 1/11(월) | 410,190 | 1 King Bed · Exclusive Rate Advance Purchase | 410,190 | 338,800 |
+| 1/12(화) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 340,010 |
+| 1/13(수) | 407,770 | 1 King Bed · Exclusive Rate Advance Purchase | 407,770 | 338,800 |
 | 1/14(목) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 338,800 |
 | 1/15(금) | 407,770 | 1 King Bed · Exclusive Rate Advance Purchase | 407,770 | 343,640 |
 | 1/16(토) | 482,790 | 1 King Bed · Exclusive Rate Advance Purchase | 482,790 | 399,300 |
 | 1/17(일) | 433,180 | 2 Twin Beds · Exclusive Rate Advance Purchase | 433,180 | 318,230 |
-| 1/18(월) | 413,820 | 1 King Bed · Exclusive Rate Advance Purchase | 413,820 | 338,800 |
-| 1/19(화) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 338,800 |
+| 1/18(월) | 413,820 | 2 Twin Beds · Exclusive Rate Advance Purchase | 413,820 | 338,800 |
+| 1/19(화) | 406,560 | 1 King Bed · Exclusive Rate Advance Purchase | 406,560 | 338,800 |
 | 1/20(수) | 408,980 | 1 King Bed · Exclusive Rate Advance Purchase | 408,980 | 338,800 |
-| 1/21(목) | 406,560 | 1 King Bed · Exclusive Rate Advance Purchase | 406,560 | 338,800 |
+| 1/21(목) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 338,800 |
 | 1/22(금) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 371,470 |
-| 1/23(토) | 482,790 | 1 King Bed · Exclusive Rate Advance Purchase | 482,790 | 441,650 |
-| 1/24(일) | 411,400 | 2 Twin Beds · Exclusive Rate Advance Purchase | 411,400 | 314,600 |
+| 1/23(토) | 482,790 | 2 Twin Beds · Exclusive Rate Advance Purchase | 482,790 | 441,650 |
+| 1/24(일) | 411,400 | 1 King Bed · Exclusive Rate Advance Purchase | 411,400 | 314,600 |
 | 1/25(월) | 413,820 | 2 Twin Beds · Exclusive Rate Advance Purchase | 413,820 | 338,800 |
-| 1/26(화) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 338,800 |
+| 1/26(화) | 406,560 | 1 King Bed · Exclusive Rate Advance Purchase | 406,560 | 338,800 |
 | 1/27(수) | 410,190 | 1 King Bed · Exclusive Rate Advance Purchase | 410,190 | 338,800 |
 | 1/28(목) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 338,800 |
-| 1/29(금) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 340,010 |
+| 1/29(금) | 406,560 | 1 King Bed · Exclusive Rate Advance Purchase | 406,560 | 340,010 |
 | 1/30(토) | 463,430 | 2 Twin Beds · Exclusive Rate Advance Purchase | 463,430 | 463,430 |
-| 1/31(일) | 421,080 | 2 Twin Beds · Exclusive Rate Advance Purchase | 421,080 | 390,830 |
+| 1/31(일) | 421,080 | 1 King Bed · Exclusive Rate Advance Purchase | 421,080 | 390,830 |
 | 2/1(월) | 422,290 | 1 King Bed · Exclusive Rate Advance Purchase | 422,290 | 338,800 |
 | 2/2(화) | 406,560 | 1 King Bed · Exclusive Rate Advance Purchase | 406,560 | 338,800 |
-| 2/3(수) | 416,240 | 1 King Bed · Exclusive Rate Advance Purchase | 416,240 | 340,010 |
-| 2/4(목) | 422,290 | 2 Twin Beds · Exclusive Rate Advance Purchase | 422,290 | 341,220 |
+| 2/3(수) | 416,240 | 2 Twin Beds · Exclusive Rate Advance Purchase | 416,240 | 340,010 |
+| 2/4(목) | 422,290 | 1 King Bed · Exclusive Rate Advance Purchase | 422,290 | 341,220 |
 | 2/5(금) | 415,030 | 1 King Bed · Exclusive Rate Advance Purchase | 415,030 | 344,850 |
 | 2/6(토) | 438,020 | 1 King Bed · Exclusive Rate Advance Purchase | 438,020 | 438,020 |
 | 2/7(일) | 442,860 | 1 King Bed · Exclusive Rate Advance Purchase | 442,860 | 423,500 |
 | 2/8(월) | 456,170 | 1 King Bed · Exclusive Rate Advance Purchase | 456,170 | 448,910 |
-| 2/9(화) | 421,080 | 1 King Bed · Exclusive Rate Advance Purchase | 421,080 | 389,620 |
+| 2/9(화) | 421,080 | 2 Twin Beds · Exclusive Rate Advance Purchase | 421,080 | 389,620 |
 | 2/10(수) | 417,450 | 2 Twin Beds · Exclusive Rate Advance Purchase | 417,450 | 340,010 |
-| 2/11(목) | 424,710 | 1 King Bed · Exclusive Rate Advance Purchase | 424,710 | 341,220 |
-| 2/12(금) | 422,290 | 1 King Bed · Exclusive Rate Advance Purchase | 422,290 | 422,290 |
-| 2/13(토) | 506,990 | 2 Twin Beds · Exclusive Rate Advance Purchase | 506,990 | 436,810 |
-| 2/14(일) | 440,440 | 1 King Bed · Exclusive Rate Advance Purchase | 499,730 | 440,440 |
-| 2/15(월) | 421,080 | 1 King Bed · Exclusive Rate Advance Purchase | 421,080 | 421,080 |
+| 2/11(목) | 424,710 | 2 Twin Beds · Exclusive Rate Advance Purchase | 424,710 | 341,220 |
+| 2/12(금) | 422,290 | 2 Twin Beds · Exclusive Rate Advance Purchase | 422,290 | 422,290 |
+| 2/13(토) | 506,990 | 1 King Bed · Exclusive Rate Advance Purchase | 506,990 | 506,990 |
+| 2/14(일) | 433,180 | 1 King Bed · Exclusive Rate Advance Purchase | 498,520 | 433,180 |
+| 2/15(월) | 421,080 | 2 Twin Beds · Exclusive Rate Advance Purchase | 421,080 | 340,010 |
 | 2/16(화) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 340,010 |
 | 2/17(수) | 419,870 | 1 King Bed · Exclusive Rate Advance Purchase | 419,870 | 419,870 |
-| 2/18(목) | 427,130 | 2 Twin Beds · Exclusive Rate Advance Purchase | 427,130 | 340,010 |
+| 2/18(목) | 427,130 | 1 King Bed · Exclusive Rate Advance Purchase | 427,130 | 427,130 |
 | 2/19(금) | 419,870 | 2 Twin Beds · Exclusive Rate Advance Purchase | 419,870 | 344,850 |
 | 2/20(토) | 517,880 | 2 Twin Beds · Exclusive Rate Advance Purchase | 517,880 | 383,570 |
-| 2/21(일) | 526,350 | 1 King Bed · Exclusive Rate Advance Purchase | 786,500 | 482,790 |
-| 2/22(월) | 485,210 | 1 King Bed · Exclusive Rate Advance Purchase | 746,570 | 422,290 |
-| 2/23(화) | 516,670 | 1 King Bed · Exclusive Rate Advance Purchase | 781,660 | 417,450 |
+| 2/21(일) | 526,350 | 1 King Bed · Exclusive Rate Advance Purchase | 822,800 | 482,790 |
+| 2/22(월) | 497,310 | 1 King Bed · Exclusive Rate Advance Purchase | 764,720 | 422,290 |
+| 2/23(화) | 505,780 | 1 King Bed · Exclusive Rate Advance Purchase | 774,400 | 417,450 |
 | 2/24(수) | 552,970 | 1 King Bed · Exclusive Rate Advance Purchase | 763,510 | 393,250 |
-| 2/25(목) | 596,530 | 1 King Bed · Exclusive Rate Advance Purchase | 793,760 | 450,120 |
+| 2/25(목) | 596,530 | 1 King Bed · Exclusive Rate Advance Purchase | 804,650 | 450,120 |
 | 2/26(금) | 632,830 | 1 King Bed · Exclusive Rate Advance Purchase | 810,700 | 471,900 |
 | 2/27(토) | 707,850 | 1 King Bed · Exclusive Rate Advance Purchase | 849,420 | 475,530 |
-| 2/28(일) | 733,260 | 1 King Bed · Exclusive Rate Advance Purchase | 938,960 | 479,160 |
+| 2/28(일) | 733,260 | 1 King Bed · Exclusive Rate Advance Purchase | 928,070 | 479,160 |
 | 3/1(월) | 390,830 | 1 King Bed · Exclusive Rate Advance Purchase | 637,670 | 376,310 |
 | 3/2(화) | 458,590 | 1 King Bed · Exclusive Rate Advance Purchase | 696,960 | 436,810 |
-| 3/3(수) | 444,070 | 1 King Bed · Exclusive Rate Advance Purchase | 719,950 | 376,310 |
-| 3/4(목) | 473,110 | 1 King Bed · Exclusive Rate Advance Purchase | 681,230 | 400,510 |
-| 3/5(금) | 554,180 | 1 King Bed · Exclusive Rate Advance Purchase | 741,730 | 471,900 |
+| 3/3(수) | 445,280 | 1 King Bed · Exclusive Rate Advance Purchase | 677,600 | 376,310 |
+| 3/4(목) | 473,110 | 1 King Bed · Exclusive Rate Advance Purchase | 675,180 | 400,510 |
+| 3/5(금) | 563,860 | 1 King Bed · Exclusive Rate Advance Purchase | 746,570 | 471,900 |
 | 3/6(토) | 590,480 | 1 King Bed · Exclusive Rate Advance Purchase | 724,790 | 471,900 |
-| 3/7(일) | 497,310 | 1 King Bed · Exclusive Rate Advance Purchase | 735,680 | 423,500 |
-| 3/8(월) | 431,970 | 1 King Bed · Exclusive Rate Advance Purchase | 740,520 | 385,990 |
+| 3/7(일) | 497,310 | 1 King Bed · Exclusive Rate Advance Purchase | 757,460 | 423,500 |
+| 3/8(월) | 431,970 | 1 King Bed · Exclusive Rate Advance Purchase | 780,450 | 385,990 |
 | 3/9(화) | 475,530 | 1 King Bed · Exclusive Rate Advance Purchase | 739,310 | 383,570 |
 | 3/10(수) | 492,470 | 1 King Bed · Exclusive Rate Advance Purchase | 757,460 | 382,360 |
 | 3/11(목) | 605,000 | 1 King Bed · Exclusive Rate Advance Purchase | 824,010 | 422,290 |
 | 3/12(금) | 730,840 | 1 King Bed · Exclusive Rate Advance Purchase | 925,650 | 484,000 |
-| 3/13(토) | 479,160 | 2 Twin Beds · Exclusive Rate Advance Purchase | 479,160 | 469,480 |
-| 3/14(일) | 491,260 | 1 King Bed · Exclusive Rate Advance Purchase | 491,260 | 314,600 |
-| 3/15(월) | 479,160 | 1 King Bed · Exclusive Rate Advance Purchase | 479,160 | 338,800 |
-| 3/16(화) | 475,530 | 2 Twin Beds · Exclusive Rate Advance Purchase | 475,530 | 340,010 |
-| 3/17(수) | 463,430 | 2 Twin Beds · Exclusive Rate Advance Purchase | 463,430 | 338,800 |
-| 3/18(목) | 468,270 | 1 King Bed · Exclusive Rate Advance Purchase | 468,270 | 340,010 |
-| 3/19(금) | 392,040 | 1 King Bed · Exclusive Rate Advance Purchase | 392,040 | 392,040 |
+| 3/13(토) | 479,160 | 1 King Bed · Exclusive Rate Advance Purchase | 479,160 | 469,480 |
+| 3/14(일) | 491,260 | 2 Twin Beds · Exclusive Rate Advance Purchase | 491,260 | 314,600 |
+| 3/15(월) | 479,160 | 2 Twin Beds · Exclusive Rate Advance Purchase | 479,160 | 338,800 |
+| 3/16(화) | 475,530 | 1 King Bed · Exclusive Rate Advance Purchase | 475,530 | 340,010 |
+| 3/17(수) | 463,430 | 1 King Bed · Exclusive Rate Advance Purchase | 463,430 | 338,800 |
+| 3/18(목) | 468,270 | 2 Twin Beds · Exclusive Rate Advance Purchase | 468,270 | 340,010 |
+| 3/19(금) | 392,040 | 2 Twin Beds · Exclusive Rate Advance Purchase | 392,040 | 392,040 |
 | 3/20(토) | 765,930 | 2 Twin Beds · Exclusive Rate Advance Purchase | 765,930 | 486,420 |
 | 3/21(일) | 408,980 | 2 Twin Beds · Exclusive Rate Advance Purchase | 408,980 | 408,980 |
 | 3/22(월) | 448,910 | 2 Twin Beds · Exclusive Rate Advance Purchase | 448,910 | 364,210 |
 | 3/23(화) | 377,520 | 2 Twin Beds · Exclusive Rate Advance Purchase | 377,520 | 377,520 |
 | 3/24(수) | 462,220 | 2 Twin Beds · Exclusive Rate Advance Purchase | 462,220 | 338,800 |
-| 3/25(목) | 377,520 | 2 Twin Beds · Exclusive Rate Advance Purchase | 377,520 | 377,520 |
+| 3/25(목) | 377,520 | 1 King Bed · Exclusive Rate Advance Purchase | 377,520 | 377,520 |
 | 3/26(금) | 522,720 | 2 Twin Beds · Exclusive Rate Advance Purchase | 522,720 | 505,780 |
-| 3/27(토) | 872,410 | 2 Twin Beds · Exclusive Rate Advance Purchase | 872,410 | 494,890 |
-| 3/28(일) | 418,660 | 1 King Bed · Exclusive Rate Advance Purchase | 418,660 | 413,820 |
-| 3/29(월) | 421,080 | 1 King Bed · Exclusive Rate Advance Purchase | 421,080 | 356,950 |
-| 3/30(화) | 404,140 | 1 King Bed · Exclusive Rate Advance Purchase | 404,140 | 382,360 |
+| 3/27(토) | 872,410 | 1 King Bed · Exclusive Rate Advance Purchase | 872,410 | 494,890 |
+| 3/28(일) | 418,660 | 2 Twin Beds · Exclusive Rate Advance Purchase | 418,660 | 413,820 |
+| 3/29(월) | 421,080 | 2 Twin Beds · Exclusive Rate Advance Purchase | 421,080 | 356,950 |
+| 3/30(화) | 404,140 | 2 Twin Beds · Exclusive Rate Advance Purchase | 404,140 | 382,360 |
 | 3/31(수) | 410,190 | 2 Twin Beds · Exclusive Rate Advance Purchase | 410,190 | 367,840 |
 | 4/1(목) | 406,560 | 2 Twin Beds · Exclusive Rate Advance Purchase | 406,560 | 385,990 |
 | 4/2(금) | 482,790 | 1 King Bed · Exclusive Rate Advance Purchase | 482,790 | 469,480 |
-| 4/3(토) | 959,530 | 1 King Bed · Exclusive Rate Advance Purchase | 959,530 | 690,910 |
+| 4/3(토) | 959,530 | 2 Twin Beds · Exclusive Rate Advance Purchase | 959,530 | 690,910 |
 | 4/4(일) | 479,160 | 1 King Bed · Exclusive Rate Advance Purchase | 479,160 | 479,160 |
-| 4/5(월) | 436,810 | 1 King Bed · Exclusive Rate Advance Purchase | 436,810 | 419,870 |
-| 4/6(화) | 475,530 | 2 Twin Beds · Exclusive Rate Advance Purchase | 475,530 | 456,170 |
+| 4/5(월) | 436,810 | 2 Twin Beds · Exclusive Rate Advance Purchase | 436,810 | 419,870 |
+| 4/6(화) | 475,530 | 1 King Bed · Exclusive Rate Advance Purchase | 475,530 | 456,170 |
 | 4/7(수) | 457,380 | 1 King Bed · Exclusive Rate Advance Purchase | 457,380 | 452,540 |
-| 4/8(목) | 476,740 | 2 Twin Beds · Exclusive Rate Advance Purchase | 476,740 | 428,340 |
+| 4/8(목) | 476,740 | 1 King Bed · Exclusive Rate Advance Purchase | 476,740 | 428,340 |
 | 4/9(금) | 451,330 | 2 Twin Beds · Exclusive Rate Advance Purchase | 451,330 | 423,500 |
-| 4/10(토) | 888,140 | 1 King Bed · Exclusive Rate Advance Purchase | 888,140 | 657,030 |
-| 4/11(일) | 425,920 | 2 Twin Beds · Exclusive Rate Advance Purchase | 425,920 | 413,820 |
-| 4/12(월) | 439,230 | 2 Twin Beds · Exclusive Rate Advance Purchase | 439,230 | 381,150 |
+| 4/10(토) | 888,140 | 2 Twin Beds · Exclusive Rate Advance Purchase | 888,140 | 657,030 |
+| 4/11(일) | 425,920 | 1 King Bed · Exclusive Rate Advance Purchase | 425,920 | 413,820 |
+| 4/12(월) | 439,230 | 1 King Bed · Exclusive Rate Advance Purchase | 439,230 | 381,150 |
 | 4/13(화) | 439,230 | 2 Twin Beds · Exclusive Rate Advance Purchase | 439,230 | 410,190 |
-| 4/14(수) | 436,810 | 1 King Bed · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
+| 4/14(수) | 436,810 | 2 Twin Beds · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
 | 4/15(목) | 454,960 | 1 King Bed · Exclusive Rate Advance Purchase | 454,960 | 454,960 |
-| 4/16(금) | 498,520 | 2 Twin Beds · Exclusive Rate Advance Purchase | 498,520 | 433,180 |
-| 4/17(토) | 782,870 | 1 King Bed · Exclusive Rate Advance Purchase | 782,870 | 693,330 |
+| 4/16(금) | 498,520 | 1 King Bed · Exclusive Rate Advance Purchase | 498,520 | 433,180 |
+| 4/17(토) | 782,870 | 2 Twin Beds · Exclusive Rate Advance Purchase | 782,870 | 693,330 |
 | 4/18(일) | 413,820 | 2 Twin Beds · Exclusive Rate Advance Purchase | 413,820 | 413,820 |
 | 4/19(월) | 384,780 | 2 Twin Beds · Exclusive Rate Advance Purchase | 384,780 | 367,840 |
-| 4/20(화) | 477,950 | 2 Twin Beds · Exclusive Rate Advance Purchase | 477,950 | 464,640 |
+| 4/20(화) | 477,950 | 1 King Bed · Exclusive Rate Advance Purchase | 477,950 | 464,640 |
 | 4/21(수) | 624,360 | 1 King Bed · Exclusive Rate Advance Purchase | 959,530 | 557,810 |
-| 4/22(목) | 609,840 | 1 King Bed · Exclusive Rate Advance Purchase | 609,840 | 554,180 |
+| 4/22(목) | 609,840 | 2 Twin Beds · Exclusive Rate Advance Purchase | 609,840 | 554,180 |
 | 4/23(금) | 485,210 | 2 Twin Beds · Exclusive Rate Advance Purchase | 485,210 | 402,930 |
 | 4/24(토) | 702,163 | 1 King Bed · Exclusive Rate 30% Off | 702,163 | 702,163 |
 | 4/25(일) | 413,820 | 2 Twin Beds · Exclusive Rate Advance Purchase | 413,820 | 413,820 |
 | 4/26(월) | 436,810 | 1 King Bed · Exclusive Rate Advance Purchase | 436,810 | 378,730 |
 | 4/27(화) | 436,810 | 2 Twin Beds · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
-| 4/28(수) | 436,810 | 1 King Bed · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
+| 4/28(수) | 436,810 | 2 Twin Beds · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
 | 4/29(목) | 436,810 | 1 King Bed · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
-| 4/30(금) | 531,190 | 1 King Bed · Exclusive Rate Advance Purchase | 531,190 | 500,940 |
+| 4/30(금) | 531,190 | 2 Twin Beds · Exclusive Rate Advance Purchase | 531,190 | 500,940 |
 | 5/1(토) | 741,730 | 2 Twin Beds · Exclusive Rate Advance Purchase | 741,730 | 694,540 |
 | 5/2(일) | 580,800 | 2 Twin Beds · Exclusive Rate Advance Purchase | 580,800 | 552,970 |
-| 5/3(월) | 497,310 | 2 Twin Beds · Exclusive Rate Advance Purchase | 497,310 | 424,710 |
-| 5/4(화) | 500,940 | 1 King Bed · Exclusive Rate Advance Purchase | 500,940 | 379,940 |
-| 5/5(수) | 457,380 | 2 Twin Beds · Exclusive Rate Advance Purchase | 457,380 | 457,380 |
-| 5/6(목) | 448,910 | 2 Twin Beds · Exclusive Rate Advance Purchase | 448,910 | 448,910 |
+| 5/3(월) | 497,310 | 1 King Bed · Exclusive Rate Advance Purchase | 497,310 | 424,710 |
+| 5/4(화) | 500,940 | 2 Twin Beds · Exclusive Rate Advance Purchase | 500,940 | 379,940 |
+| 5/5(수) | 457,380 | 1 King Bed · Exclusive Rate Advance Purchase | 457,380 | 457,380 |
+| 5/6(목) | 448,910 | 1 King Bed · Exclusive Rate Advance Purchase | 448,910 | 448,910 |
 | 5/7(금) | 514,250 | 2 Twin Beds · Exclusive Rate Advance Purchase | 514,250 | 514,250 |
 | 5/8(토) | 785,290 | 2 Twin Beds · Exclusive Rate Advance Purchase | 785,290 | 745,360 |
 | 5/9(일) | 479,160 | 1 King Bed · Exclusive Rate Advance Purchase | 479,160 | 445,280 |
 | 5/10(월) | 378,730 | 1 King Bed · Exclusive Rate Advance Purchase | 378,730 | 370,260 |
-| 5/11(화) | 367,840 | 1 King Bed · Exclusive Rate Advance Purchase | 367,840 | 367,840 |
+| 5/11(화) | 367,840 | 2 Twin Beds · Exclusive Rate Advance Purchase | 367,840 | 367,840 |
 | 5/12(수) | 940,170 | 2 Twin Beds · Exclusive Rate Advance Purchase | 940,170 | 484,000 |
 | 5/13(목) | 602,580 | 2 Twin Beds · Exclusive Rate Advance Purchase | 602,580 | 436,810 |
-| 5/14(금) | 828,850 | 1 King Bed · Exclusive Rate Advance Purchase | 828,850 | 494,890 |
-| 5/15(토) | 592,900 | 1 King Bed · Exclusive Rate Advance Purchase | 592,900 | 592,900 |
+| 5/14(금) | 828,850 | 2 Twin Beds · Exclusive Rate Advance Purchase | 828,850 | 494,890 |
+| 5/15(토) | 592,900 | 2 Twin Beds · Exclusive Rate Advance Purchase | 592,900 | 592,900 |
 | 5/16(일) | 429,550 | 1 King Bed · Exclusive Rate Advance Purchase | 429,550 | 429,550 |
 | 5/17(월) | 367,840 | 1 King Bed · Exclusive Rate Advance Purchase | 367,840 | 367,840 |
-| 5/18(화) | 640,090 | 1 King Bed · Exclusive Rate Advance Purchase | 640,090 | 637,670 |
+| 5/18(화) | 640,090 | 2 Twin Beds · Exclusive Rate Advance Purchase | 640,090 | 637,670 |
 | 5/19(수) | 681,230 | 1 King Bed · Exclusive Rate Advance Purchase | 681,230 | 666,710 |
-| 5/20(목) | 791,340 | 1 King Bed · Exclusive Rate Advance Purchase | 791,340 | 762,300 |
-| 5/21(금) | 677,600 | 2 Twin Beds · Exclusive Rate Advance Purchase | 677,600 | 661,870 |
-| 5/22(토) | 670,340 | 1 King Bed · Exclusive Rate Advance Purchase | 670,340 | 631,620 |
-| 5/23(일) | 452,540 | 1 King Bed · Exclusive Rate Advance Purchase | 452,540 | 441,650 |
+| 5/20(목) | 791,340 | 2 Twin Beds · Exclusive Rate Advance Purchase | 791,340 | 762,300 |
+| 5/21(금) | 677,600 | 1 King Bed · Exclusive Rate Advance Purchase | 677,600 | 661,870 |
+| 5/22(토) | 670,340 | 2 Twin Beds · Exclusive Rate Advance Purchase | 670,340 | 631,620 |
+| 5/23(일) | 452,540 | 2 Twin Beds · Exclusive Rate Advance Purchase | 452,540 | 441,650 |
 | 5/24(월) | 382,360 | 1 King Bed · Exclusive Rate Advance Purchase | 382,360 | 376,310 |
 | 5/25(화) | 528,770 | 2 Twin Beds · Exclusive Rate | 528,770 | 528,770 |
-| 5/26(수) | 508,200 | 2 Twin Beds · Exclusive Rate | 508,200 | 508,200 |
-| 5/27(목) | 635,250 | 2 Twin Beds · Exclusive Rate | 635,250 | 635,250 |
+| 5/26(수) | 508,200 | 1 King Bed · Exclusive Rate | 508,200 | 508,200 |
+| 5/27(목) | 635,250 | 1 King Bed · Exclusive Rate | 635,250 | 635,250 |
 | 5/28(금) | 728,420 | 1 King Bed · Exclusive Rate Advance Purchase | 728,420 | 701,800 |
-| 5/29(토) | 771,980 | 1 King Bed · Exclusive Rate Advance Purchase | 771,980 | 771,980 |
-| 5/30(일) | 480,370 | 1 King Bed · Exclusive Rate Advance Purchase | 480,370 | 434,390 |
+| 5/29(토) | 771,980 | 2 Twin Beds · Exclusive Rate Advance Purchase | 771,980 | 771,980 |
+| 5/30(일) | 480,370 | 2 Twin Beds · Exclusive Rate Advance Purchase | 480,370 | 434,390 |
 | 5/31(월) | 436,810 | 1 King Bed · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
-| 6/1(화) | 436,810 | 1 King Bed · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
+| 6/1(화) | 436,810 | 2 Twin Beds · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
 | 6/2(수) | 441,650 | 1 King Bed · Exclusive Rate Advance Purchase | 441,650 | 441,650 |
-| 6/3(목) | 578,380 | 2 Twin Beds · Exclusive Rate Advance Purchase | 578,380 | 533,610 |
+| 6/3(목) | 578,380 | 1 King Bed · Exclusive Rate Advance Purchase | 578,380 | 533,610 |
 | 6/4(금) | 673,970 | 1 King Bed · Exclusive Rate Advance Purchase | 673,970 | 627,990 |
-| 6/5(토) | 842,160 | 2 Twin Beds · Exclusive Rate Advance Purchase | 842,160 | 817,960 |
-| 6/6(일) | 435,600 | 1 King Bed · Exclusive Rate Advance Purchase | 435,600 | 415,030 |
+| 6/5(토) | 842,160 | 1 King Bed · Exclusive Rate Advance Purchase | 842,160 | 817,960 |
+| 6/6(일) | 435,600 | 2 Twin Beds · Exclusive Rate Advance Purchase | 435,600 | 415,030 |
 | 6/7(월) | 436,810 | 1 King Bed · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
 | 6/8(화) | 436,810 | 2 Twin Beds · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
 | 6/9(수) | 436,810 | 2 Twin Beds · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
@@ -394,10 +394,10 @@
 | 6/15(화) | 446,490 | 2 Twin Beds · Exclusive Rate Advance Purchase | 446,490 | 436,810 |
 | 6/16(수) | 440,440 | 2 Twin Beds · Exclusive Rate Advance Purchase | 440,440 | 439,230 |
 | 6/17(목) | 440,440 | 1 King Bed · Exclusive Rate Advance Purchase | 440,440 | 439,230 |
-| 6/18(금) | 565,070 | 2 Twin Beds · Exclusive Rate Advance Purchase | 565,070 | 549,340 |
-| 6/19(토) | 762,300 | 2 Twin Beds · Exclusive Rate Advance Purchase | 762,300 | 755,040 |
+| 6/18(금) | 565,070 | 1 King Bed · Exclusive Rate Advance Purchase | 565,070 | 549,340 |
+| 6/19(토) | 762,300 | 1 King Bed · Exclusive Rate Advance Purchase | 762,300 | 755,040 |
 | 6/20(일) | 430,760 | 2 Twin Beds · Exclusive Rate Advance Purchase | 430,760 | 413,820 |
-| 6/21(월) | 436,810 | 2 Twin Beds · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
+| 6/21(월) | 436,810 | 1 King Bed · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
 | 6/22(화) | 436,810 | 2 Twin Beds · Exclusive Rate Advance Purchase | 436,810 | 436,810 |
 
 </details>
@@ -418,7 +418,7 @@
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 12/25(금) | 1,270,500 | Executive Lounge Access 1 Bedroom Suite  · HoteLux Exclusive Rate | 1,403,600 | 1,270,500 |
+| 12/25(금) | 해당 요금 없음 |  | – | – |
 | 12/26(토) | 907,500 | Guest Room 1 King · HoteLux Exclusive Rate | 1,064,800 | 798,600 |
 | 12/27(일) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 665,500 |
 | 12/28(월) | 665,500 | Guest Room 1 King · HoteLux Exclusive Rate | 822,800 | 665,500 |
@@ -617,8 +617,8 @@
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 12/25(금) | 847,000 | Deluxe Room, 1 King Bed · Exclusive Rate | – | 847,000 |
-| 12/26(토) | 847,000 | Deluxe Room, 1 King Bed · Exclusive Rate | 968,000 | 847,000 |
+| 12/25(금) | 847,000 | Deluxe Room, 1 King Bed · Exclusive Rate | 968,000 | 847,000 |
+| 12/26(토) | 847,000 | Deluxe Room, 1 King Bed · Exclusive Rate | 847,000 | 847,000 |
 | 12/27(일) | 726,000 | Deluxe Room, 1 King Bed · Exclusive Rate | 847,000 | 726,000 |
 | 12/28(월) | 726,000 | Deluxe Room, 1 King Bed · Exclusive Rate | 726,000 | 726,000 |
 | 12/29(화) | 726,000 | Deluxe Room, 1 King Bed · Exclusive Rate | 847,000 | 726,000 |
@@ -816,7 +816,7 @@
 
 | 체크인 | 최저 객실 | 객실·요금제 | 두번째 객실 | 역대 최저 |
 |---|---:|---|---:|---:|
-| 12/25(금) | 1,320,000 | Deluxe Room, 1 King · Virtuoso Asia Pacific Region Exclusive Rate | 1,320,000 | 1,320,000 |
+| 12/25(금) | 해당 요금 없음 |  | – | – |
 | 12/26(토) | 1,265,000 | Deluxe Room, 1 King · Virtuoso Asia Pacific Region Exclusive Rate | 1,265,000 | 1,210,000 |
 | 12/27(일) | 1,045,000 | Deluxe Room, 1 King · Virtuoso Asia Pacific Region Exclusive Rate | 1,045,000 | 858,000 |
 | 12/28(월) | 990,000 | Deluxe Room, 1 King · Virtuoso Asia Pacific Region Exclusive Rate | 990,000 | 858,000 |
@@ -824,7 +824,7 @@
 | 12/30(수) | 1,045,000 | Deluxe Room, 1 King · Virtuoso Asia Pacific Region Exclusive Rate | 1,045,000 | 880,000 |
 | 12/31(목) | 1,265,000 | Deluxe Room, 1 King · Virtuoso Asia Pacific Region Exclusive Rate | 1,265,000 | 1,045,000 |
 | 1/1(금) | 1,540,000 | Business Deluxe Room, 1 King · Virtuoso Rate | 2,530,000 | 1,243,000 |
-| 1/2(토) | 1,023,000 | Deluxe Room, 1 King · Virtuoso Asia Pacific Region Exclusive Rate | 1,265,000 | 880,000 |
+| 1/2(토) | 1,265,000 | Business Deluxe Room, 1 King · Virtuoso Rate | 1,375,000 | 1,243,000 |
 | 1/3(일) | 748,000 | Deluxe Room, 1 King · Virtuoso Asia Pacific Region Exclusive Rate | 748,000 | 583,000 |
 | 1/4(월) | 660,000 | Deluxe Room, 1 King · Virtuoso Asia Pacific Region Exclusive Rate | 660,000 | 550,000 |
 | 1/5(화) | 638,000 | Deluxe Room, 1 King · Virtuoso Asia Pacific Region Exclusive Rate | 638,000 | 517,000 |
@@ -1036,7 +1036,7 @@
 | 1/12(화) | 338,800 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 387,200 | 338,800 |
 | 1/13(수) | 338,800 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 387,200 | 338,800 |
 | 1/14(목) | 338,800 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 387,200 | 338,800 |
-| 1/15(금) | 363,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 423,500 | 338,800 |
+| 1/15(금) | 해당 요금 없음 |  | – | – |
 | 1/16(토) | 544,500 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 605,000 | 544,500 |
 | 1/17(일) | 363,000 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 423,500 | 338,800 |
 | 1/18(월) | 338,800 | Grand Deluxe Double Mipo Harbor View · HoteLux Exclusive Rate | 387,200 | 338,800 |
