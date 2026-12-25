@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-25T13:10:56.094Z",
+ "runAt": "2026-12-25T17:56:01.332Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
@@ -16,7 +16,7 @@
    "name": "그랜드 하얏트 서울",
    "date": "2027-05-11",
    "krw": 367840,
-   "room": "2 Twin Beds",
+   "room": "1 King Bed",
    "plan": "Exclusive Rate Advance Purchase"
   },
   "jw-marriott-seoul": {
