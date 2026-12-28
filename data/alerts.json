@@ -1,105 +1,35 @@
 {
- "runAt": "2026-12-28T03:55:08.050Z",
+ "runAt": "2026-12-28T15:19:22.476Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
  "alerts": [
   {
    "hotel": "파크 하얏트 부산",
-   "date": "2026-12-31",
+   "date": "2027-02-08",
    "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
    "plan": "Hyatt Prive Rate",
-   "prev": 770000,
-   "now": 638000,
+   "prev": 613800,
+   "now": 451000,
    "kind": "drop",
-   "pct": 17.1
+   "pct": 26.5
   },
   {
    "hotel": "파크 하얏트 부산",
-   "date": "2026-12-31",
+   "date": "2027-02-08",
    "room": "1 King Bed Deluxe",
    "plan": "Hyatt Prive Rate",
-   "prev": 825000,
-   "now": 682000,
+   "prev": 657800,
+   "now": 495000,
    "kind": "drop",
-   "pct": 17.3
-  },
-  {
-   "hotel": "파크 하얏트 부산",
-   "date": "2027-01-01",
-   "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
-   "plan": "Hyatt Prive Rate",
-   "prev": 770000,
-   "now": 682000,
-   "kind": "drop",
-   "pct": 11.4
-  },
-  {
-   "hotel": "파크 하얏트 부산",
-   "date": "2027-01-01",
-   "room": "1 King Bed Deluxe",
-   "plan": "Hyatt Prive Rate",
-   "prev": 814000,
-   "now": 726000,
-   "kind": "drop",
-   "pct": 10.8
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2026-12-30",
-   "room": "1 King Bed Mountain View",
-   "plan": "Exclusive Rate",
-   "prev": 761090,
-   "now": 687280,
-   "kind": "drop",
-   "pct": 9.7
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-06-19",
-   "room": "2 Twin Beds",
-   "plan": "Exclusive Rate Advance Purchase",
-   "prev": 751410,
-   "now": 687280,
-   "kind": "drop",
-   "pct": 8.5
-  },
-  {
-   "hotel": "그랜드 하얏트 서울",
-   "date": "2027-06-19",
-   "room": "1 King Bed",
-   "plan": "Exclusive Rate Advance Purchase",
-   "prev": 751410,
-   "now": 687280,
-   "kind": "drop",
-   "pct": 8.5
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2026-12-30",
-   "room": "Deluxe Room, 1 King Bed",
-   "plan": "Exclusive Rate",
-   "prev": 786500,
-   "now": 701800,
-   "kind": "drop",
-   "pct": 10.8
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2026-12-30",
-   "room": "Flexible Rate Executive Lounge Access Guest Room 1 King",
-   "plan": "Exclusive Rate",
-   "prev": 895400,
-   "now": 822800,
-   "kind": "drop",
-   "pct": 8.1
+   "pct": 24.7
   }
  ],
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
    "date": "2027-01-11",
-   "krw": 360800,
+   "krw": 366300,
    "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
    "plan": "Hyatt Prive Rate"
   },
