@@ -1,9 +1,180 @@
 {
- "runAt": "2026-12-29T19:01:50.290Z",
+ "runAt": "2026-12-30T04:20:34.272Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
- "alerts": [],
+ "alerts": [
+  {
+   "hotel": "JW 메리어트 동대문",
+   "date": "2026-12-30",
+   "room": "Deluxe Guest Room, 2 Double Beds",
+   "plan": "Exclusive Rate",
+   "prev": 786500,
+   "now": 701800,
+   "kind": "drop",
+   "pct": 10.8
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-01-09",
+   "room": "Grand Deluxe Double Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 544500,
+   "now": 484000,
+   "kind": "drop",
+   "pct": 11.1
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-01-09",
+   "room": "Premier Twin, Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 605000,
+   "now": 544500,
+   "kind": "drop",
+   "pct": 10
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-01-16",
+   "room": "Grand Deluxe Double Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 544500,
+   "now": 484000,
+   "kind": "drop",
+   "pct": 11.1
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-01-16",
+   "room": "Premier Twin, Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 605000,
+   "now": 544500,
+   "kind": "drop",
+   "pct": 10
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-01-23",
+   "room": "Grand Deluxe Double Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 544500,
+   "now": 484000,
+   "kind": "drop",
+   "pct": 11.1
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-01-23",
+   "room": "Premier Twin, Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 605000,
+   "now": 556600,
+   "kind": "drop",
+   "pct": 8
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-01-30",
+   "room": "Grand Deluxe Double Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 544500,
+   "now": 484000,
+   "kind": "drop",
+   "pct": 11.1
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-01-30",
+   "room": "Premier Twin, Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 605000,
+   "now": 544500,
+   "kind": "drop",
+   "pct": 10
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-02-05",
+   "room": "Grand Deluxe Double Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 484000,
+   "now": 435600,
+   "kind": "drop",
+   "pct": 10
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-02-05",
+   "room": "Premier Twin, Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 544500,
+   "now": 496100,
+   "kind": "drop",
+   "pct": 8.9
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-02-13",
+   "room": "Grand Deluxe Double Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 544500,
+   "now": 484000,
+   "kind": "drop",
+   "pct": 11.1
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-02-13",
+   "room": "Premier Twin, Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 605000,
+   "now": 556600,
+   "kind": "drop",
+   "pct": 8
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-02-20",
+   "room": "Grand Deluxe Double Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 544500,
+   "now": 484000,
+   "kind": "drop",
+   "pct": 11.1
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-03-20",
+   "room": "Grand Deluxe Double Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 665500,
+   "now": 605000,
+   "kind": "drop",
+   "pct": 9.1
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-03-20",
+   "room": "Premier Twin, Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 726000,
+   "now": 665500,
+   "kind": "drop",
+   "pct": 8.3
+  },
+  {
+   "hotel": "시그니엘 부산",
+   "date": "2027-03-27",
+   "room": "Grand Deluxe Double Mipo Harbor View",
+   "plan": "HoteLux Exclusive Rate",
+   "prev": 665500,
+   "now": 605000,
+   "kind": "drop",
+   "pct": 9.1
+  }
+ ],
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
