@@ -1,90 +1,9 @@
 {
- "runAt": "2026-12-31T13:57:14.076Z",
+ "runAt": "2026-12-31T18:49:21.836Z",
  "firstRun": false,
  "newHotels": [],
  "failed": [],
- "alerts": [
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-04-08",
-   "room": "Deluxe Room, 1 King Bed",
-   "plan": "Exclusive Rate",
-   "prev": 847000,
-   "now": 750200,
-   "kind": "drop",
-   "pct": 11.4
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-04-08",
-   "room": "Deluxe Guest Room, 2 Double Beds",
-   "plan": "Exclusive Rate",
-   "prev": 847000,
-   "now": 750200,
-   "kind": "drop",
-   "pct": 11.4
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-04-14",
-   "room": "Deluxe Room, 1 King Bed",
-   "plan": "Exclusive Rate",
-   "prev": 665500,
-   "now": 605000,
-   "kind": "drop",
-   "pct": 9.1
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-04-14",
-   "room": "Deluxe Guest Room, 2 Double Beds",
-   "plan": "Exclusive Rate",
-   "prev": 665500,
-   "now": 605000,
-   "kind": "drop",
-   "pct": 9.1
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-04-15",
-   "room": "Deluxe Room, 1 King Bed",
-   "plan": "Exclusive Rate",
-   "prev": 665500,
-   "now": 605000,
-   "kind": "drop",
-   "pct": 9.1
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-04-15",
-   "room": "Deluxe Guest Room, 2 Double Beds",
-   "plan": "Exclusive Rate",
-   "prev": 665500,
-   "now": 605000,
-   "kind": "drop",
-   "pct": 9.1
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-04-30",
-   "room": "Deluxe Room, 1 King Bed",
-   "plan": "Exclusive Rate",
-   "prev": 726000,
-   "now": 665500,
-   "kind": "drop",
-   "pct": 8.3
-  },
-  {
-   "hotel": "JW 메리어트 동대문",
-   "date": "2027-04-30",
-   "room": "Deluxe Guest Room, 2 Double Beds",
-   "plan": "Exclusive Rate",
-   "prev": 726000,
-   "now": 665500,
-   "kind": "drop",
-   "pct": 8.3
-  }
- ],
+ "alerts": [],
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
@@ -97,7 +16,7 @@
    "name": "그랜드 하얏트 서울",
    "date": "2027-05-17",
    "krw": 367840,
-   "room": "2 Twin Beds",
+   "room": "1 King Bed",
    "plan": "Exclusive Rate Advance Purchase"
   },
   "jw-marriott-seoul": {
