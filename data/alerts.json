@@ -1,52 +1,102 @@
 {
- "runAt": "2026-12-31T03:58:33.496Z",
+ "runAt": "2026-12-31T13:57:14.076Z",
  "firstRun": false,
  "newHotels": [],
- "failed": [
+ "failed": [],
+ "alerts": [
   {
-   "key": "park-hyatt-busan",
-   "name": "파크 하얏트 부산",
-   "err": "尚未开通权限"
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-04-08",
+   "room": "Deluxe Room, 1 King Bed",
+   "plan": "Exclusive Rate",
+   "prev": 847000,
+   "now": 750200,
+   "kind": "drop",
+   "pct": 11.4
   },
   {
-   "key": "grand-hyatt-seoul",
-   "name": "그랜드 하얏트 서울",
-   "err": "尚未开通权限"
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-04-08",
+   "room": "Deluxe Guest Room, 2 Double Beds",
+   "plan": "Exclusive Rate",
+   "prev": 847000,
+   "now": 750200,
+   "kind": "drop",
+   "pct": 11.4
   },
   {
-   "key": "jw-marriott-seoul",
-   "name": "JW 메리어트 서울(강남)",
-   "err": "尚未开通权限"
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-04-14",
+   "room": "Deluxe Room, 1 King Bed",
+   "plan": "Exclusive Rate",
+   "prev": 665500,
+   "now": 605000,
+   "kind": "drop",
+   "pct": 9.1
   },
   {
-   "key": "jw-marriott-dongdaemun",
-   "name": "JW 메리어트 동대문",
-   "err": "尚未开通权限"
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-04-14",
+   "room": "Deluxe Guest Room, 2 Double Beds",
+   "plan": "Exclusive Rate",
+   "prev": 665500,
+   "now": 605000,
+   "kind": "drop",
+   "pct": 9.1
   },
   {
-   "key": "shilla-seoul",
-   "name": "신라호텔 서울",
-   "err": "尚未开通权限"
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-04-15",
+   "room": "Deluxe Room, 1 King Bed",
+   "plan": "Exclusive Rate",
+   "prev": 665500,
+   "now": 605000,
+   "kind": "drop",
+   "pct": 9.1
   },
   {
-   "key": "signiel-busan",
-   "name": "시그니엘 부산",
-   "err": "尚未开通权限"
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-04-15",
+   "room": "Deluxe Guest Room, 2 Double Beds",
+   "plan": "Exclusive Rate",
+   "prev": 665500,
+   "now": 605000,
+   "kind": "drop",
+   "pct": 9.1
+  },
+  {
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-04-30",
+   "room": "Deluxe Room, 1 King Bed",
+   "plan": "Exclusive Rate",
+   "prev": 726000,
+   "now": 665500,
+   "kind": "drop",
+   "pct": 8.3
+  },
+  {
+   "hotel": "JW 메리어트 동대문",
+   "date": "2027-04-30",
+   "room": "Deluxe Guest Room, 2 Double Beds",
+   "plan": "Exclusive Rate",
+   "prev": 726000,
+   "now": 665500,
+   "kind": "drop",
+   "pct": 8.3
   }
  ],
- "alerts": [],
  "best": {
   "park-hyatt-busan": {
    "name": "파크 하얏트 부산",
-   "date": "2027-01-06",
-   "krw": 356400,
+   "date": "2027-01-28",
+   "krw": 352000,
    "room": "Standard Rate 1 King Bed-floor To Ceiling Windows-tv In Bathroomviews-marina -city View",
    "plan": "Hyatt Prive Rate"
   },
   "grand-hyatt-seoul": {
    "name": "그랜드 하얏트 서울",
-   "date": "2027-03-23",
-   "krw": 377520,
+   "date": "2027-05-17",
+   "krw": 367840,
    "room": "2 Twin Beds",
    "plan": "Exclusive Rate Advance Purchase"
   },
@@ -69,7 +119,7 @@
    "date": "2027-01-13",
    "krw": 528000,
    "room": "Deluxe Room, 1 King",
-   "plan": "Virtuoso Asia Pacific Region Exclusive Rate"
+   "plan": "Virtuoso Global Hotels Program"
   },
   "signiel-busan": {
    "name": "시그니엘 부산",
